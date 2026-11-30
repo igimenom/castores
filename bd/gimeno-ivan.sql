@@ -39,10 +39,8 @@ limit 5;
 --     del local menos los del visitante y una columna marcador que diga ajustado si la diferencia
 --     es de un gol o menos, gane quien gane, y amplio si no.
 
-select
-	id_partido,
-	jornada,
-	if(abs(goles_local - goles_visitante) <= 1, 'ajustado', 'amplio') as marcador
+select id_partido,jornada, abs(goles_local - goles_visitante) as diferencia,
+if(abs(goles_local - goles_visitante) <= 1, 'ajustado', 'amplio') as marcador
 from partido
 where jornada between 3 and 5;
 
@@ -62,6 +60,7 @@ select
 	min(fecha_nacimiento) as veterano,
 	max(fecha_nacimiento) as joven
 from jugador
+group by id_equipo
 order by joven desc;
 
 -- S6. Equipos (por número) que han marcado 2 goles o más en casa en dos partidos o más, y en
