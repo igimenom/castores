@@ -71,9 +71,7 @@ Trata de proteger la información.
 * Autenticación: Controla la identidad de los usuarios y sus permisos.
 * Resiliencia: Capacidad de recuperarse ante incidentes.
 ## Fabricación aditiva
-Tranforma un diseño digital a un objeto físico del mundo real.
-
-Se construye mediante la superposición capa a capa del material.
+Tranforma un diseño digital a un objeto físico del mundo real. Se construye mediante la superposición capa a capa del material.
 
 ## Mejoras entorno IT y OT
 ### Mejoras entorno IT (información, software)
