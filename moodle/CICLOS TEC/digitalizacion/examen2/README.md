@@ -74,7 +74,7 @@ Trata de proteger la información.
 Tranforma un diseño digital a un objeto físico del mundo real.
 
 Se construye mediante la superposición capa a capa del material.
----
+
 ## Mejoras entorno IT y OT
 ### Mejoras entorno IT (información, software)
 * + capacidad analítica predicitva mediante big data.
