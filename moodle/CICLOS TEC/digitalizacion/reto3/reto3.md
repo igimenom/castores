@@ -366,7 +366,39 @@ El resto de aplicaciones sigue funcionando con normalidad.
 **Instala la versión convencional y extrae la versión portable en una carpeta independiente.**
 
 ![alt text](image-53.png)
+![alt text](image-54.png)
 
 **Ejecuta ambas versiones y prueba sus funcionalidades utilizando los documentos de la empresa.**
 
+![alt text](image-55.png)
+
+Se observa que la versión instalada está en español mientras que la portable está en inglés.
+
+Más allá de ese detalle, no hay ninguna diferencia visible entre ambas, simplemente una se instala y guarda archivos en AppData y en el registro Windows, mientras que, la versión portable guarda los archivos de configuración y plugins en la misma carpeta del ejecutable.
+
 **Completa la siguiente tabla:**
+
+
+| Característica | Instalable | Portable |
+| :--- | :--- | :--- |
+| **Requiere instalación** | Sí (mediante asistente `.exe`). | No (solo descomprimir y ejecutar). |
+| **Requiere permisos de administrador** | Sí (para escribir en `Archivos de programa` y el Registro). | No (funciona con permisos de usuario estándar). |
+| **Ubicación de los archivos** | Ruta fija del sistema (por defecto `C:\Program Files\Notepad++`). | Cualquier carpeta elegida por el usuario o memoria externa. |
+| **Ubicación de la configuración** | En el perfil de usuario del sistema (`%AppData%\Notepad++`). | En la misma carpeta del ejecutable (gracias al archivo `doLocalConf.xml`). |
+| **Aparece en las aplicaciones instaladas** | Sí (en Configuración de Windows y Panel de control). | No (el sistema no lo registra como programa instalado). |
+| **Puede ejecutarse desde otra unidad** | No de forma nativa (depende de rutas y registros locales). | Sí (desde un USB, disco externo o carpeta sincronizada en la nube). |
+| **Procedimiento de eliminación** | Ejecutar el desinstalador oficial desde Windows. | Borrar directamente la carpeta que contiene el programa. |
+
+**Modifica alguna opción de configuración y comprueba si se conserva al cerrar y volver a abrir cada aplicación.**
+
+![alt text](image-56.png)
+
+**Configuramos el modo oscuro, en ambas aplicaciones. Comprobamos que en ambas versiones se guarda la configuración.**
+
+**Explica en qué situaciones profesionales sería recomendable utilizar aplicaciones portables.**
+
+Principales razones:
+* Sin instalación ni permisos: Funcionan con solo descargarlos y ejecutarlos, lo que permite usarlos en ordenadores bloqueados donde no tienes permisos de administrador.
+* Máxima movilidad: Se pueden guardar y ejecutar directamente desde memorias externas (USB, tarjetas SD, discos duros), permitiéndote llevar tus herramientas a cualquier PC sin depender de Internet ni perder tiempo instalando.
+* Ahorro de espacio y rendimiento: Al ejecutarse desde dispositivos externos y no instalarse en el equipo, liberan almacenamiento interno y evitan que el ordenador se vuelva lento por acumular programas.
+* No alteran el sistema: Guardan su configuración en su propia carpeta sin modificar el registro de Windows, lo que previene errores y problemas de estabilidad en el PC.
