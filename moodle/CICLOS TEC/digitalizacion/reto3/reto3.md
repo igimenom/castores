@@ -201,3 +201,172 @@ Comprueba el estado de Microsoft Defender:
 * Protección en tiempo real.
 ![alt text](image-25.png)
 * Estado de las actualizaciones de seguridad del antivirus.
+![alt text](image-26.png)
+
+Descarga e instala Malwarebytes Free o una herramienta equivalente de análisis bajo demanda.
+
+1. Comprueba que la herramienta está actualizada.
+![alt text](image-27.png)
+2. Realiza un análisis de seguridad de la carpeta de la empresa o del equipo.
+![alt text](image-28.png)
+3. Interpreta los resultados obtenidos.
+No se detectaron amenazas. Especifica los PUP (Potentially Unwanted Program), que son programas potencialmente no deseados y los PUM (Potentially Unwanted Modification) modificaciones que se hacen de forma malintencionada. En este caso, estamos limpios según el análisis.
+4. Compara las funcionalidades de la herramienta instalada con Microsoft Defender.
+
+| Característica | Microsoft Defender | Malwarebytes Free |
+| :--- | :--- | :--- |
+| **Función principal** | Antivirus principal de prevención y defensa continua. | Herramienta de limpieza y desinfección bajo demanda. |
+| **Protección en tiempo real** | **Sí** (bloquea amenazas automáticamente 24/7). | **No** (solo actúa cuando inicias un análisis manual). |
+| **Protección contra Ransomware** | **Sí** (incluye carpetas protegidas y bloqueo activo). | **No** (requiere la versión de pago/Premium). |
+| **Cortafuegos (Firewall)** | **Sí**, integrado nativamente en el sistema. | **No** incluye cortafuegos propio. |
+| **Detección de Adware y PUPs** | Buena, pero menos agresiva con software no deseado. | **Excelente** (su punto más fuerte para limpiar el PC). |
+| **Escaneos programados** | Sí (mediante el Programador de tareas de Windows). | **No** (solo análisis manuales). |
+| **Sistemas operativos** | Exclusivo de Windows (integrado de fábrica). | Windows, macOS, Android e iOS (requiere instalación). |
+| **Compatibilidad entre sí** | Pueden convivir sin conflictos si Malwarebytes está en modo gratuito. | Ideal como "segunda opinión" junto a Defender. |
+
+**Explica si recomendarías utilizar ambas herramientas en una empresa y por qué.**
+
+No recomiendo usar Malwarebytes Free como solución habitual o estándar en una empresa. Como herramienta puntual de diagnóstico en un equipo concreto puede servir, pero una empresa necesita defensa continua, gestión centralizada y cumplimiento legal que la versión gratuita no ofrece.
+
+Por qué no encaja Malwarebytes Free en entorno corporativo: 
+* Sin protección en tiempo real ni automatización: Al no analizar de forma continua ni admitir escaneos programados, deja huecos operativos entre revisiones manuales.
+
+* Sin gestión centralizada: Un departamento de TI no puede supervisar, actualizar ni auditar decenas o cientos de equipos de forma ágil desde una consola unificada.
+
+* Licenciamiento y soporte: Usar versiones gratuitas en entornos comerciales suele chocar con condiciones de uso empresarial y carece de soporte técnico o acuerdos de nivel de servicio.
+
+Qué sí recomiendo para una empresa: 
+
+* Defender para empresas como base: Si se usa el ecosistema de Microsoft, conviene evolucionar del Defender básico doméstico hacia planes empresariales (como Microsoft Defender for Business o Microsoft 365) con consola centralizada, control de aplicaciones y respuesta ante incidentes.
+
+## Actividad 7. Software ofimático y de utilidad general
+### 7.1. LibreOffice Calc
+
+En la carpeta Administracion encontrarás el archivo Ventas.csv.
+
+Ábrelo con LibreOffice Calc y realiza las siguientes operaciones:
+
+1. Importa correctamente los datos.
+![alt text](image-29.png)
+2. Añade una columna denominada Importe .
+![alt text](image-30.png)
+3. Calcula el importe de cada producto multiplicando las unidades por el precio.
+![alt text](image-31.png)
+4. Calcula el importe total de las ventas.
+![alt text](image-32.png)
+5. Genera un gráfico que represente los importes por producto.
+![alt text](image-33.png)
+6. Guarda el documento en formato ODS.
+![alt text](image-34.png)
+7. Exporta el documento a PDF.
+![alt text](image-35.png)
+
+Guarda ambos archivos en la carpeta Informes .
+
+![alt text](image-36.png)
+
+### 7.2. Instalación de software de utilidad general
+
+**Descarga e instala VLC Media Player.**
+
+![alt text](image-37.png)
+![alt text](image-38.png)
+
+**Comprueba su funcionamiento reproduciendo un archivo multimedia de prueba.**
+
+![alt text](image-39.png)
+
+**Indica qué formatos admite, qué licencia utiliza y qué utilidad podría tener dentro de la empresa.**
+
+# VLC Media Player en el entorno empresarial
+
+**VLC Media Player** es uno de los reproductores multimedia más versátiles y utilizados tanto a nivel doméstico como corporativo.
+
+---
+
+## 1. Formatos que admite
+
+Su mayor ventaja es que **incluye sus propios códecs internos**, por lo que no depende de instalar paquetes externos en los equipos de la empresa. Soporta prácticamente cualquier archivo multimedia existente:
+
+* **Vídeo:** MP4, MKV, AVI, MOV, WMV, FLV, WebM, MPEG (1, 2 y 4), OGG, 3GP, VOB (DVD), M2TS (Blu-ray sin protección DRM), entre muchos otros.
+* **Audio:** MP3, WAV, FLAC, AAC, OGG, WMA, AC3, DTS, M4A, Opus, MIDI.
+* **Subtítulos y listas:** SRT, ASS/SSA, SUB, VTT, M3U, PLS, XSPF.
+* **Protocolos de red y streaming:** HTTP/HTTPS, RTSP, RTP, UDP, MMS, HLS (M3U8) y emisiones multicast.
+
+---
+
+## 2. Licencia que utiliza
+
+* **Licencia:** **GNU General Public License v2.0 (GPLv2)** (o posterior, según componentes).
+* **Implicaciones para la empresa:**
+  * Es **software libre y de código abierto (FOSS)**.
+  * **100 % gratuito para uso comercial y empresarial**, sin límite de puestos o instalaciones y sin necesidad de adquirir licencias.
+  * No contiene publicidad, telemetría invasiva ni software adicional oculto (*adware*).
+  * Solo impone obligaciones legales si la empresa modifica su código fuente y redistribuye esa versión alterada (en cuyo caso debe liberar también el código modificado). Para uso interno estándar no exige ninguna gestión legal.
+
+---
+
+## 3. Utilidad dentro de la empresa
+
+En un entorno corporativo, VLC va mucho más allá de reproducir vídeos locales:
+
+* **Reproducción universal sin soporte técnico:** Evita tickets a soporte de TI cuando empleados, marketing o departamentos legales reciben grabaciones en formatos poco comunes (cámaras de seguridad, grabaciones de llamadas, vídeos de proveedores o clientes).
+* **Visualización de cámaras IP y videovigilancia:** Permite conectarse directamente a flujos **RTSP/HTTP** de cámaras de seguridad o sistemas de monitorización sin necesidad de instalar software propietario pesado del fabricante.
+* **Transmisión en red interna (Streaming / Multicast):** Puede emitir vídeo o audio por la red local hacia múltiples equipos simultáneamente (útil para formación interna, comunicados corporativos, eventos o pantallas informativas / cartelería digital básica).
+* **Conversión y extracción rápida de formatos:** Sirve para convertir vídeos pesados a formatos más ligeros (por ejemplo, a MP4 H.264) para enviarlos por correo o subirlos a la intranet, así como para extraer solo el audio de una reunión grabada.
+* **Grabación de pantalla y captura de dispositivos:** Permite grabar demostraciones rápidas de escritorio o capturar señal desde tarjetas capturadoras o webcams sin instalar herramientas adicionales.
+* **Despliegue masivo sencillo:** Dispone de instaladores silenciosos (`.msi` y parámetros `/S` en `.exe`), lo que facilita su distribución centralizada mediante herramientas como Microsoft Intune, SCCM o GPO.
+
+# Actividad 8. Actualización y desinstalación de aplicaciones
+## 8.1. Actualización
+Comprueba mediante winget las actualizaciones disponibles.
+
+Actualiza Inkscape. Si no tiene actualizaciones disponibles, selecciona otra aplicación de usuario que pueda actualizarse.
+
+Registra:
+* Versión inicial.
+1.4.2
+![alt text](image-40.png)
+* Procedimiento utilizado.
+Hacemos en powershell winget install Inskscape, entonces se desinstala la antigua versión e instala la nueva.
+![alt text](image-41.png)
+![alt text](image-42.png)
+
+* Versión final.
+1.4.4
+![alt text](image-43.png)
+* Incidencias detectadas.
+Ninguna.
+* Comprobación del funcionamiento después de actualizar.
+El funcionamiento es fluido y correto.
+![alt text](image-44.png)
+## 8.2. Desinstalación
+La empresa ha decidido que no necesita LibreCAD en este equipo.
+
+1. Comprueba que LibreCAD está instalado y funciona.
+![alt text](image-45.png)
+2. Desinstala la aplicación.
+![alt text](image-46.png)
+![alt text](image-47.png)
+3. Comprueba que ya no aparece en el listado de aplicaciones instaladas.
+![alt text](image-48.png)
+4. Verifica si se conservan archivos o configuraciones de la aplicación.
+Al parecer si se conserva el archivo librecad.alias en la carpeta AppData.
+![alt text](image-50.png)
+5. Comprueba que el resto de las aplicaciones siguen funcionando correctamente.
+El resto de aplicaciones sigue funcionando con normalidad.
+![alt text](image-51.png)
+
+## Actividad 9. Aplicaciones portables
+
+**Descarga desde su página oficial las versiones instalable y portable de Notepad++.**
+
+![alt text](image-52.png)
+
+**Instala la versión convencional y extrae la versión portable en una carpeta independiente.**
+
+![alt text](image-53.png)
+
+**Ejecuta ambas versiones y prueba sus funcionalidades utilizando los documentos de la empresa.**
+
+**Completa la siguiente tabla:**
