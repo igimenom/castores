@@ -139,10 +139,65 @@ Descarga e instala TreeSize Free o una herramienta equivalente.
 Realiza un análisis de la carpeta C:\Empresa .
 
 1. Identifica las carpetas que más espacio ocupan.
+![alt text](image-13.png)
 2. Localiza los archivos de mayor tamaño.
+![alt text](image-14.png)
 3. Identifica los archivos temporales.
+![alt text](image-15.png)
 4. Localiza los archivos duplicados y comprueba que su contenido es idéntico, mediante
 una herramienta de comparación o calculando su hash.
+![alt text](image-17.png)
 5. Elimina los archivos temporales y las copias duplicadas innecesarias, conservando los
 originales.
+![alt text](image-18.png)
 6. Realiza un nuevo análisis.
+![alt text](image-19.png)
+
+| Parámetro | Antes | Después |
+| :--- | :--- | :--- |
+| **Tamaño de C:\Empresa** | 500,05 MB | 100,05 MB |
+| **Espacio ocupado por archivos temporales** | 300,00 MB | 0 MB |
+| **Espacio ocupado por duplicados** | 100,00 MB | 0 MB |
+| **Espacio recuperado** | — | **400,00 MB** |
+
+## Actividad 5. Recuperación de archivos eliminados
+
+Descarga e instala Recuva o una herramienta equivalente de recuperación de archivos.
+
+En la carpeta Administracion encontrarás el archivo Facturacion.txt .
+
+1. Comprueba el contenido del archivo.
+![alt text](image-20.png)
+2. Elimínalo permanentemente utilizando Mayúsculas + Suprimir.
+
+3. Ejecuta la herramienta de recuperación.
+4. Intenta localizar y recuperar el archivo eliminado.
+![alt text](image-21.png)
+5. Si es posible, recupera el archivo en una ubicación de almacenamiento distinta de la
+unidad analizada.
+![alt text](image-22.png)
+6. Comprueba que su contenido es correcto, si has podido recuperarlo.
+![alt text](image-23.png)
+
+Responde:
+- **¿Se ha podido recuperar el archivo?**  
+Sí, el archivo `Facturacion.txt` se ha podido localizar y recuperar con éxito junto con su contenido original.
+
+- **¿Por qué es posible recuperar determinados archivos eliminados?**  
+Al eliminar un archivo de forma permanente (`Mayús + Supr`), el sistema operativo no borra físicamente los datos del disco duro de inmediato. En su lugar, elimina la referencia en la tabla de asignación de archivos (como la MFT en NTFS) y marca esos sectores como **espacio libre disponible** para ser reutilizado. Mientras esa zona no sea ocupada por nueva información, los datos permanecen intactos y herramientas como Recuva pueden reconstruirlos.
+
+- **¿En qué situaciones podría ser imposible recuperarlos?**  
+  - **Sobrescritura de datos:** Cuando se guardan nuevos archivos, se instalan programas o el propio sistema operativo escribe datos temporales encima de los sectores donde estaba el archivo borrado.
+  - **Unidades SSD con función TRIM activa:** Los discos de estado sólido ejecutan el comando TRIM para limpiar de forma física e inmediata los bloques marcados como libres con el fin de mantener su rendimiento, haciendo la recuperación prácticamente imposible.
+  - **Formateo de bajo nivel o borrado seguro:** Si se ha realizado un formateo completo (no rápido) o utilizado software de destrucción de datos que rellena los sectores con ceros o valores aleatorios.
+  - **Daño físico grave:** Fallos mecánicos o electrónicos severos en el soporte de almacenamiento.
+
+- **¿Por qué es recomendable recuperar los archivos en una unidad diferente?**  
+Para **evitar la sobrescritura**. Si guardas el archivo recuperado en la misma partición o disco que estás analizando, el sistema operativo podría escribir ese archivo (o los temporales del proceso) exactamente sobre los sectores donde aún residen otros archivos eliminados que aún no han sido rescatados, destruyéndolos permanentemente.
+## Actividad 6. Seguridad del equipo
+Comprueba el estado de Microsoft Defender:
+* Protección antivirus.
+![alt text](image-24.png)
+* Protección en tiempo real.
+![alt text](image-25.png)
+* Estado de las actualizaciones de seguridad del antivirus.
