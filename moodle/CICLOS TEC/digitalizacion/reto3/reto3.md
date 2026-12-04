@@ -331,17 +331,21 @@ Registra:
 ![alt text](image-40.png)
 * Procedimiento utilizado.
 Hacemos en powershell winget install Inskscape, entonces se desinstala la antigua versión e instala la nueva.
+
 ![alt text](image-41.png)
 ![alt text](image-42.png)
 
 * Versión final.
 1.4.4
+
 ![alt text](image-43.png)
 * Incidencias detectadas.
 Ninguna.
 * Comprobación del funcionamiento después de actualizar.
 El funcionamiento es fluido y correto.
+
 ![alt text](image-44.png)
+
 ## 8.2. Desinstalación
 La empresa ha decidido que no necesita LibreCAD en este equipo.
 
@@ -354,9 +358,11 @@ La empresa ha decidido que no necesita LibreCAD en este equipo.
 ![alt text](image-48.png)
 4. Verifica si se conservan archivos o configuraciones de la aplicación.
 Al parecer si se conserva el archivo librecad.alias en la carpeta AppData.
+
 ![alt text](image-50.png)
 5. Comprueba que el resto de las aplicaciones siguen funcionando correctamente.
 El resto de aplicaciones sigue funcionando con normalidad.
+
 ![alt text](image-51.png)
 
 ## Actividad 9. Aplicaciones portables
