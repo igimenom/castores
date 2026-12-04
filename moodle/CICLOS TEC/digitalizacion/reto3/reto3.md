@@ -120,17 +120,25 @@ Descarga e instala 7-Zip desde su página oficial.
 Realiza las siguientes operaciones:
 
 1. Comprime la carpeta Documentacion en formato ZIP.
+
 ![alt text](image-3.png)
+
 2. Comprime la misma carpeta en formato 7z.
 ![alt text](image-4.png)
+
 3. Compara el tamaño de los archivos obtenidos.
+
 ![alt text](image-5.png)
+
 4. Crea un archivo comprimido de la carpeta Administracion protegido mediante contraseña y cifrado AES-256.
 ![alt text](image-6.png)
+
 5. Comprueba que se necesita la contraseña para extraer su contenido
+
 ![alt text](image-7.png)
-6. Extrae y comprueba el contenido del archivo Backup.zip situado en
-Copias_seguridad .
+
+6. Extrae y comprueba el contenido del archivo Backup.zip situado en copias_seguridad.
+
 ![alt text](image-8.png)
 
 ## Actividad 4. Análisis y limpieza del almacenamiento
@@ -139,18 +147,29 @@ Descarga e instala TreeSize Free o una herramienta equivalente.
 Realiza un análisis de la carpeta C:\Empresa .
 
 1. Identifica las carpetas que más espacio ocupan.
+
 ![alt text](image-13.png)
+
 2. Localiza los archivos de mayor tamaño.
+
 ![alt text](image-14.png)
+
 3. Identifica los archivos temporales.
+
 ![alt text](image-15.png)
+
 4. Localiza los archivos duplicados y comprueba que su contenido es idéntico, mediante
 una herramienta de comparación o calculando su hash.
+
 ![alt text](image-17.png)
+
 5. Elimina los archivos temporales y las copias duplicadas innecesarias, conservando los
 originales.
+
 ![alt text](image-18.png)
+
 6. Realiza un nuevo análisis.
+
 ![alt text](image-19.png)
 
 | Parámetro | Antes | Después |
@@ -204,18 +223,28 @@ Para **evitar la sobrescritura**. Si guardas el archivo recuperado en la misma p
 ## Actividad 6. Seguridad del equipo
 Comprueba el estado de Microsoft Defender:
 * Protección antivirus.
+
 ![alt text](image-24.png)
+
 * Protección en tiempo real.
+
 ![alt text](image-25.png)
+
 * Estado de las actualizaciones de seguridad del antivirus.
+
 ![alt text](image-26.png)
+
 
 Descarga e instala Malwarebytes Free o una herramienta equivalente de análisis bajo demanda.
 
 1. Comprueba que la herramienta está actualizada.
+
 ![alt text](image-27.png)
+
 2. Realiza un análisis de seguridad de la carpeta de la empresa o del equipo.
+
 ![alt text](image-28.png)
+
 3. Interpreta los resultados obtenidos.
 No se detectaron amenazas. Especifica los PUP (Potentially Unwanted Program), que son programas potencialmente no deseados y los PUM (Potentially Unwanted Modification) modificaciones que se hacen de forma malintencionada. En este caso, estamos limpios según el análisis.
 4. Compara las funcionalidades de la herramienta instalada con Microsoft Defender.
@@ -254,18 +283,30 @@ En la carpeta Administracion encontrarás el archivo Ventas.csv.
 Ábrelo con LibreOffice Calc y realiza las siguientes operaciones:
 
 1. Importa correctamente los datos.
+
 ![alt text](image-29.png)
+
 2. Añade una columna denominada Importe .
 ![alt text](image-30.png)
+
 3. Calcula el importe de cada producto multiplicando las unidades por el precio.
+
 ![alt text](image-31.png)
+
 4. Calcula el importe total de las ventas.
+
 ![alt text](image-32.png)
+
 5. Genera un gráfico que represente los importes por producto.
+
 ![alt text](image-33.png)
+
 6. Guarda el documento en formato ODS.
+
 ![alt text](image-34.png)
+
 7. Exporta el documento a PDF.
+
 ![alt text](image-35.png)
 
 Guarda ambos archivos en la carpeta Informes .
@@ -277,6 +318,7 @@ Guarda ambos archivos en la carpeta Informes .
 **Descarga e instala VLC Media Player.**
 
 ![alt text](image-37.png)
+
 ![alt text](image-38.png)
 
 **Comprueba su funcionamiento reproduciendo un archivo multimedia de prueba.**
@@ -335,11 +377,14 @@ Actualiza Inkscape. Si no tiene actualizaciones disponibles, selecciona otra apl
 Registra:
 * Versión inicial.
 1.4.2
+
 ![alt text](image-40.png)
+
 * Procedimiento utilizado.
 Hacemos en powershell winget install Inskscape, entonces se desinstala la antigua versión e instala la nueva.
 
 ![alt text](image-41.png)
+
 ![alt text](image-42.png)
 
 * Versión final.
@@ -357,20 +402,29 @@ El funcionamiento es fluido y correto.
 La empresa ha decidido que no necesita LibreCAD en este equipo.
 
 1. Comprueba que LibreCAD está instalado y funciona.
+
 ![alt text](image-45.png)
+
 2. Desinstala la aplicación.
+
 ![alt text](image-46.png)
+
 ![alt text](image-47.png)
+
 3. Comprueba que ya no aparece en el listado de aplicaciones instaladas.
+
 ![alt text](image-48.png)
+
 4. Verifica si se conservan archivos o configuraciones de la aplicación.
 Al parecer si se conserva el archivo librecad.alias en la carpeta AppData.
 
 ![alt text](image-50.png)
+
 5. Comprueba que el resto de las aplicaciones siguen funcionando correctamente.
 El resto de aplicaciones sigue funcionando con normalidad.
 
 ![alt text](image-51.png)
+
 
 ## Actividad 9. Aplicaciones portables
 
@@ -381,6 +435,7 @@ El resto de aplicaciones sigue funcionando con normalidad.
 **Instala la versión convencional y extrae la versión portable en una carpeta independiente.**
 
 ![alt text](image-53.png)
+
 ![alt text](image-54.png)
 
 **Ejecuta ambas versiones y prueba sus funcionalidades utilizando los documentos de la empresa.**
