@@ -248,6 +248,7 @@ Descarga e instala Malwarebytes Free o una herramienta equivalente de análisis 
 ![alt text](image-28.png)
 
 3. Interpreta los resultados obtenidos.
+
 No se detectaron amenazas. Especifica los PUP (Potentially Unwanted Program), que son programas potencialmente no deseados y los PUM (Potentially Unwanted Modification) modificaciones que se hacen de forma malintencionada. En este caso, estamos limpios según el análisis.
 4. Compara las funcionalidades de la herramienta instalada con Microsoft Defender.
 
