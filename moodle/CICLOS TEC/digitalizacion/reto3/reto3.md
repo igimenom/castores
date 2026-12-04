@@ -124,6 +124,7 @@ Realiza las siguientes operaciones:
 ![alt text](image-3.png)
 
 2. Comprime la misma carpeta en formato 7z.
+
 ![alt text](image-4.png)
 
 3. Compara el tamaño de los archivos obtenidos.
@@ -131,6 +132,7 @@ Realiza las siguientes operaciones:
 ![alt text](image-5.png)
 
 4. Crea un archivo comprimido de la carpeta Administracion protegido mediante contraseña y cifrado AES-256.
+
 ![alt text](image-6.png)
 
 5. Comprueba que se necesita la contraseña para extraer su contenido
@@ -286,7 +288,8 @@ En la carpeta Administracion encontrarás el archivo Ventas.csv.
 
 ![alt text](image-29.png)
 
-2. Añade una columna denominada Importe .
+2. Añade una columna denominada Importe.
+
 ![alt text](image-30.png)
 
 3. Calcula el importe de cada producto multiplicando las unidades por el precio.
