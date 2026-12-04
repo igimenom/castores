@@ -476,3 +476,27 @@ Principales razones:
 * Máxima movilidad: Se pueden guardar y ejecutar directamente desde memorias externas (USB, tarjetas SD, discos duros), permitiéndote llevar tus herramientas a cualquier PC sin depender de Internet ni perder tiempo instalando.
 * Ahorro de espacio y rendimiento: Al ejecutarse desde dispositivos externos y no instalarse en el equipo, liberan almacenamiento interno y evitan que el ordenador se vuelva lento por acumular programas.
 * No alteran el sistema: Guardan su configuración en su propia carpeta sin modificar el registro de Windows, lo que previene errores y problemas de estabilidad en el PC.
+
+# Referencias a la documentación consultada.
+
+- 7-Zip. (s. f.). *7-Zip documentation: Encryption and compression*. https://www.7-zip.org/
+- Inkscape Project. (s. f.). *Inkscape documentation and release notes*. https://inkscape.org/
+- IsardVDI. (s. f.). *Documentación oficial de IsardVDI*. https://isardvdi.com/
+- Malwarebytes. (s. f.). *Malwarebytes for Windows user guide*. https://support.malwarebytes.com/
+- Microsoft. (s. f.). *Documentación de Microsoft Defender Antivirus*. Microsoft Learn. https://learn.microsoft.com/es-es/defender-endpoint/microsoft-defender-antivirus-windows
+- Microsoft. (s. f.). *Uso de la herramienta winget para instalar y administrar aplicaciones*. Microsoft Learn. https://learn.microsoft.com/es-es/windows/package-manager/winget/
+- Notepad++. (s. f.). *Notepad++ user manual*. https://npp-user-manual.org/
+- The Document Foundation. (s. f.). *Guía de LibreOffice Calc*. https://documentation.libreoffice.org/es/documentacion-en-espanol/
+- VideoLAN. (s. f.). *VLC media player documentation*. https://www.videolan.org/doc/
+
+# Conclusión sobre el estado final del equipo
+
+Tras completar las tareas de auditoría, limpieza, actualización y despliegue de software en el entorno virtual con Windows 11, el equipo queda en un estado óptimo y listo para su uso profesional.
+
+Durante la optimización del almacenamiento, se depuraron los directorios de `C:\Empresa` eliminando archivos temporales y copias duplicadas verificadas mediante hash SHA-256. Esta limpieza liberó 400 MB de espacio —reduciendo el directorio de 500,05 MB a 100,05 MB— sin comprometer ningún archivo original, mientras que la documentación sensible quedó respaldada y protegida mediante cifrado AES-256 con 7-Zip.
+
+En materia de seguridad, el sistema conserva activa la protección en tiempo real y las definiciones al día de Microsoft Defender, respaldado por Malwarebytes Free para análisis bajo demanda. Los escaneos ejecutados sobre `C:\Empresa` confirmaron un entorno completamente limpio, con cero amenazas ni programas potencialmente no deseados detectados.
+
+Respecto al software corporativo, se inventariaron las aplicaciones instaladas, se actualizó Inkscape a la versión 1.4.4 mediante `winget` y se desinstaló LibreCAD al resultar innecesario para la actividad de la empresa. Además, se desplegaron herramientas gratuitas y de código abierto como VLC Media Player y Notepad++ (validado tanto en versión instalable como portable), y se dejaron exportados los informes financieros (`Ventas.ods` y `Ventas.pdf`) en `C:\Empresa\Informes`.
+
+Todas estas intervenciones se ejecutaron respetando los servicios, controladores y componentes de la infraestructura IsardVDI, verificando al cierre que el resto de aplicaciones corporativas operan con total normalidad y sin incidencias.
