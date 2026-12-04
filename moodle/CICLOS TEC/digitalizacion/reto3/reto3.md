@@ -321,6 +321,8 @@ En un entorno corporativo, VLC va mucho más allá de reproducir vídeos locales
 ## 8.1. Actualización
 Comprueba mediante winget las actualizaciones disponibles.
 
+![alt text](image-57.png)
+
 Actualiza Inkscape. Si no tiene actualizaciones disponibles, selecciona otra aplicación de usuario que pueda actualizarse.
 
 Registra:
