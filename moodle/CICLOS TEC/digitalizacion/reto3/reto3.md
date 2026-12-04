@@ -1,11 +1,11 @@
 # PROYECTO 03
 
 ## Actividad 1. Inventario y clasificación del software
-Realiza un inventario de las principales aplicaciones instaladas en el equipo.
+**Realiza un inventario de las principales aplicaciones instaladas en el equipo.**
 
-Puedes utilizar las herramientas de Windows o el gestor de paquetes winget .
+**Puedes utilizar las herramientas de Windows o el gestor de paquetes winget** .
 
-Completa una tabla con al menos diez aplicaciones:
+**Completa una tabla con al menos diez aplicaciones**:
 
 | Aplicación | Versión | Licencia | Modelo de distribución | Finalidad |
 | :--- | :--- | :--- | :--- | :--- |
@@ -20,7 +20,7 @@ Completa una tabla con al menos diez aplicaciones:
 | **Terminal Windows** | 1.24.11 | Software libre (Licencia MIT) | Gratuito y de código abierto (FOSS) | Emulador de terminal moderno para ejecutar herramientas de línea de comandos (PowerShell, CMD, WSL, SSH). |
 | **Microsoft OneDrive** | 26.129.0706.0003 | Software propietario (Microsoft) | Freemium (plan gratuito limitado + suscripción Microsoft 365) | Servicio de alojamiento, sincronización y copia de seguridad de archivos en la nube. |
 
-Responde a las siguientes preguntas:
+**Responde a las siguientes preguntas:**
 
 **¿Qué diferencias existen entre el software libre y el propietario?**
 
@@ -67,22 +67,22 @@ Estas herramientas garantizan la libertad de uso para cualquier fin (incluido el
 * **Microsoft OneDrive**: El plan gratuito está pensado para uso personal; para uso empresarial gestionado o mayor almacenamiento, la empresa requiere licencias comerciales de Microsoft 365 o OneDrive para la Empresa.
 
 ## Actividad 2. Selección de software
-La empresa dispone de tres departamentos:
+**La empresa dispone de tres departamentos**:
 
 * Administración.
 * Diseño gráfico y técnico.
 * Desarrollo de software.
 
-Selecciona un mínimo de cuatro aplicaciones adecuadas para cada departamento.
+**Selecciona un mínimo de cuatro aplicaciones adecuadas para cada departamento**.
 
-Para cada aplicación indica:
+**Para cada aplicación indica**:
 
 * Nombre.
 * Función.
 * Tipo de licencia.
 * Motivo de la elección.
 
-Puedes seleccionar aplicaciones que ya estén instaladas o proponer otras nuevas.
+**Puedes seleccionar aplicaciones que ya estén instaladas o proponer otras nuevas**.
 
 ### Departamento de Administración
 
