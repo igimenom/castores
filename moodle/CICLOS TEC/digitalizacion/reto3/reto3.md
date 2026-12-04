@@ -164,19 +164,26 @@ originales.
 
 Descarga e instala Recuva o una herramienta equivalente de recuperación de archivos.
 
-En la carpeta Administracion encontrarás el archivo Facturacion.txt .
+En la carpeta Administracion encontrarás el archivo Facturacion.txt.
 
 1. Comprueba el contenido del archivo.
+
 ![alt text](image-20.png)
+
 2. Elimínalo permanentemente utilizando Mayúsculas + Suprimir.
 
 3. Ejecuta la herramienta de recuperación.
 4. Intenta localizar y recuperar el archivo eliminado.
+
 ![alt text](image-21.png)
+
 5. Si es posible, recupera el archivo en una ubicación de almacenamiento distinta de la
 unidad analizada.
+
 ![alt text](image-22.png)
+
 6. Comprueba que su contenido es correcto, si has podido recuperarlo.
+
 ![alt text](image-23.png)
 
 Responde:
