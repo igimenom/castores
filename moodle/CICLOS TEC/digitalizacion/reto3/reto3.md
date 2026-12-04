@@ -1,11 +1,11 @@
 # PROYECTO 03
 
 ## Actividad 1. Inventario y clasificación del software
-Realiza un inventario de las principales aplicaciones instaladas en el equipo.
+**Realiza un inventario de las principales aplicaciones instaladas en el equipo.**
 
-Puedes utilizar las herramientas de Windows o el gestor de paquetes winget .
+**Puedes utilizar las herramientas de Windows o el gestor de paquetes winget** .
 
-Completa una tabla con al menos diez aplicaciones:
+**Completa una tabla con al menos diez aplicaciones**:
 
 | Aplicación | Versión | Licencia | Modelo de distribución | Finalidad |
 | :--- | :--- | :--- | :--- | :--- |
@@ -20,7 +20,7 @@ Completa una tabla con al menos diez aplicaciones:
 | **Terminal Windows** | 1.24.11 | Software libre (Licencia MIT) | Gratuito y de código abierto (FOSS) | Emulador de terminal moderno para ejecutar herramientas de línea de comandos (PowerShell, CMD, WSL, SSH). |
 | **Microsoft OneDrive** | 26.129.0706.0003 | Software propietario (Microsoft) | Freemium (plan gratuito limitado + suscripción Microsoft 365) | Servicio de alojamiento, sincronización y copia de seguridad de archivos en la nube. |
 
-Responde a las siguientes preguntas:
+**Responde a las siguientes preguntas:**
 
 **¿Qué diferencias existen entre el software libre y el propietario?**
 
@@ -67,22 +67,22 @@ Estas herramientas garantizan la libertad de uso para cualquier fin (incluido el
 * **Microsoft OneDrive**: El plan gratuito está pensado para uso personal; para uso empresarial gestionado o mayor almacenamiento, la empresa requiere licencias comerciales de Microsoft 365 o OneDrive para la Empresa.
 
 ## Actividad 2. Selección de software
-La empresa dispone de tres departamentos:
+**La empresa dispone de tres departamentos**:
 
 * Administración.
 * Diseño gráfico y técnico.
 * Desarrollo de software.
 
-Selecciona un mínimo de cuatro aplicaciones adecuadas para cada departamento.
+**Selecciona un mínimo de cuatro aplicaciones adecuadas para cada departamento**.
 
-Para cada aplicación indica:
+**Para cada aplicación indica**:
 
 * Nombre.
 * Función.
 * Tipo de licencia.
 * Motivo de la elección.
 
-Puedes seleccionar aplicaciones que ya estén instaladas o proponer otras nuevas.
+**Puedes seleccionar aplicaciones que ya estén instaladas o proponer otras nuevas**.
 
 ### Departamento de Administración
 
@@ -120,17 +120,27 @@ Descarga e instala 7-Zip desde su página oficial.
 Realiza las siguientes operaciones:
 
 1. Comprime la carpeta Documentacion en formato ZIP.
+
 ![alt text](image-3.png)
+
 2. Comprime la misma carpeta en formato 7z.
+
 ![alt text](image-4.png)
+
 3. Compara el tamaño de los archivos obtenidos.
+
 ![alt text](image-5.png)
+
 4. Crea un archivo comprimido de la carpeta Administracion protegido mediante contraseña y cifrado AES-256.
+
 ![alt text](image-6.png)
+
 5. Comprueba que se necesita la contraseña para extraer su contenido
+
 ![alt text](image-7.png)
-6. Extrae y comprueba el contenido del archivo Backup.zip situado en
-Copias_seguridad .
+
+6. Extrae y comprueba el contenido del archivo Backup.zip situado en copias_seguridad.
+
 ![alt text](image-8.png)
 
 ## Actividad 4. Análisis y limpieza del almacenamiento
@@ -139,18 +149,29 @@ Descarga e instala TreeSize Free o una herramienta equivalente.
 Realiza un análisis de la carpeta C:\Empresa .
 
 1. Identifica las carpetas que más espacio ocupan.
+
 ![alt text](image-13.png)
+
 2. Localiza los archivos de mayor tamaño.
+
 ![alt text](image-14.png)
+
 3. Identifica los archivos temporales.
+
 ![alt text](image-15.png)
+
 4. Localiza los archivos duplicados y comprueba que su contenido es idéntico, mediante
 una herramienta de comparación o calculando su hash.
+
 ![alt text](image-17.png)
+
 5. Elimina los archivos temporales y las copias duplicadas innecesarias, conservando los
 originales.
+
 ![alt text](image-18.png)
+
 6. Realiza un nuevo análisis.
+
 ![alt text](image-19.png)
 
 | Parámetro | Antes | Después |
@@ -164,19 +185,26 @@ originales.
 
 Descarga e instala Recuva o una herramienta equivalente de recuperación de archivos.
 
-En la carpeta Administracion encontrarás el archivo Facturacion.txt .
+En la carpeta Administracion encontrarás el archivo Facturacion.txt.
 
 1. Comprueba el contenido del archivo.
+
 ![alt text](image-20.png)
+
 2. Elimínalo permanentemente utilizando Mayúsculas + Suprimir.
 
 3. Ejecuta la herramienta de recuperación.
 4. Intenta localizar y recuperar el archivo eliminado.
+
 ![alt text](image-21.png)
+
 5. Si es posible, recupera el archivo en una ubicación de almacenamiento distinta de la
 unidad analizada.
+
 ![alt text](image-22.png)
+
 6. Comprueba que su contenido es correcto, si has podido recuperarlo.
+
 ![alt text](image-23.png)
 
 Responde:
@@ -197,19 +225,30 @@ Para **evitar la sobrescritura**. Si guardas el archivo recuperado en la misma p
 ## Actividad 6. Seguridad del equipo
 Comprueba el estado de Microsoft Defender:
 * Protección antivirus.
+
 ![alt text](image-24.png)
+
 * Protección en tiempo real.
+
 ![alt text](image-25.png)
+
 * Estado de las actualizaciones de seguridad del antivirus.
+
 ![alt text](image-26.png)
+
 
 Descarga e instala Malwarebytes Free o una herramienta equivalente de análisis bajo demanda.
 
 1. Comprueba que la herramienta está actualizada.
+
 ![alt text](image-27.png)
+
 2. Realiza un análisis de seguridad de la carpeta de la empresa o del equipo.
+
 ![alt text](image-28.png)
+
 3. Interpreta los resultados obtenidos.
+
 No se detectaron amenazas. Especifica los PUP (Potentially Unwanted Program), que son programas potencialmente no deseados y los PUM (Potentially Unwanted Modification) modificaciones que se hacen de forma malintencionada. En este caso, estamos limpios según el análisis.
 4. Compara las funcionalidades de la herramienta instalada con Microsoft Defender.
 
@@ -247,18 +286,31 @@ En la carpeta Administracion encontrarás el archivo Ventas.csv.
 Ábrelo con LibreOffice Calc y realiza las siguientes operaciones:
 
 1. Importa correctamente los datos.
+
 ![alt text](image-29.png)
-2. Añade una columna denominada Importe .
+
+2. Añade una columna denominada Importe.
+
 ![alt text](image-30.png)
+
 3. Calcula el importe de cada producto multiplicando las unidades por el precio.
+
 ![alt text](image-31.png)
+
 4. Calcula el importe total de las ventas.
+
 ![alt text](image-32.png)
+
 5. Genera un gráfico que represente los importes por producto.
+
 ![alt text](image-33.png)
+
 6. Guarda el documento en formato ODS.
+
 ![alt text](image-34.png)
+
 7. Exporta el documento a PDF.
+
 ![alt text](image-35.png)
 
 Guarda ambos archivos en la carpeta Informes .
@@ -270,6 +322,7 @@ Guarda ambos archivos en la carpeta Informes .
 **Descarga e instala VLC Media Player.**
 
 ![alt text](image-37.png)
+
 ![alt text](image-38.png)
 
 **Comprueba su funcionamiento reproduciendo un archivo multimedia de prueba.**
@@ -321,41 +374,61 @@ En un entorno corporativo, VLC va mucho más allá de reproducir vídeos locales
 ## 8.1. Actualización
 Comprueba mediante winget las actualizaciones disponibles.
 
+![alt text](image-57.png)
+
 Actualiza Inkscape. Si no tiene actualizaciones disponibles, selecciona otra aplicación de usuario que pueda actualizarse.
 
 Registra:
 * Versión inicial.
 1.4.2
+
 ![alt text](image-40.png)
+
 * Procedimiento utilizado.
 Hacemos en powershell winget install Inskscape, entonces se desinstala la antigua versión e instala la nueva.
+
 ![alt text](image-41.png)
+
 ![alt text](image-42.png)
 
 * Versión final.
 1.4.4
+
 ![alt text](image-43.png)
 * Incidencias detectadas.
 Ninguna.
 * Comprobación del funcionamiento después de actualizar.
 El funcionamiento es fluido y correto.
+
 ![alt text](image-44.png)
+
 ## 8.2. Desinstalación
 La empresa ha decidido que no necesita LibreCAD en este equipo.
 
 1. Comprueba que LibreCAD está instalado y funciona.
+
 ![alt text](image-45.png)
+
 2. Desinstala la aplicación.
+
 ![alt text](image-46.png)
+
 ![alt text](image-47.png)
+
 3. Comprueba que ya no aparece en el listado de aplicaciones instaladas.
+
 ![alt text](image-48.png)
+
 4. Verifica si se conservan archivos o configuraciones de la aplicación.
 Al parecer si se conserva el archivo librecad.alias en la carpeta AppData.
+
 ![alt text](image-50.png)
+
 5. Comprueba que el resto de las aplicaciones siguen funcionando correctamente.
 El resto de aplicaciones sigue funcionando con normalidad.
+
 ![alt text](image-51.png)
+
 
 ## Actividad 9. Aplicaciones portables
 
@@ -366,6 +439,7 @@ El resto de aplicaciones sigue funcionando con normalidad.
 **Instala la versión convencional y extrae la versión portable en una carpeta independiente.**
 
 ![alt text](image-53.png)
+
 ![alt text](image-54.png)
 
 **Ejecuta ambas versiones y prueba sus funcionalidades utilizando los documentos de la empresa.**
@@ -402,3 +476,27 @@ Principales razones:
 * Máxima movilidad: Se pueden guardar y ejecutar directamente desde memorias externas (USB, tarjetas SD, discos duros), permitiéndote llevar tus herramientas a cualquier PC sin depender de Internet ni perder tiempo instalando.
 * Ahorro de espacio y rendimiento: Al ejecutarse desde dispositivos externos y no instalarse en el equipo, liberan almacenamiento interno y evitan que el ordenador se vuelva lento por acumular programas.
 * No alteran el sistema: Guardan su configuración en su propia carpeta sin modificar el registro de Windows, lo que previene errores y problemas de estabilidad en el PC.
+
+# Referencias a la documentación consultada.
+
+- 7-Zip. (s. f.). *7-Zip documentation: Encryption and compression*. https://www.7-zip.org/
+- Inkscape Project. (s. f.). *Inkscape documentation and release notes*. https://inkscape.org/
+- IsardVDI. (s. f.). *Documentación oficial de IsardVDI*. https://isardvdi.com/
+- Malwarebytes. (s. f.). *Malwarebytes for Windows user guide*. https://support.malwarebytes.com/
+- Microsoft. (s. f.). *Documentación de Microsoft Defender Antivirus*. Microsoft Learn. https://learn.microsoft.com/es-es/defender-endpoint/microsoft-defender-antivirus-windows
+- Microsoft. (s. f.). *Uso de la herramienta winget para instalar y administrar aplicaciones*. Microsoft Learn. https://learn.microsoft.com/es-es/windows/package-manager/winget/
+- Notepad++. (s. f.). *Notepad++ user manual*. https://npp-user-manual.org/
+- The Document Foundation. (s. f.). *Guía de LibreOffice Calc*. https://documentation.libreoffice.org/es/documentacion-en-espanol/
+- VideoLAN. (s. f.). *VLC media player documentation*. https://www.videolan.org/doc/
+
+# Conclusión sobre el estado final del equipo
+
+Tras completar las tareas de auditoría, limpieza, actualización y despliegue de software en el entorno virtual con Windows 11, el equipo queda en un estado óptimo y listo para su uso profesional.
+
+Durante la optimización del almacenamiento, se depuraron los directorios de `C:\Empresa` eliminando archivos temporales y copias duplicadas verificadas mediante hash SHA-256. Esta limpieza liberó 400 MB de espacio —reduciendo el directorio de 500,05 MB a 100,05 MB— sin comprometer ningún archivo original, mientras que la documentación sensible quedó respaldada y protegida mediante cifrado AES-256 con 7-Zip.
+
+En materia de seguridad, el sistema conserva activa la protección en tiempo real y las definiciones al día de Microsoft Defender, respaldado por Malwarebytes Free para análisis bajo demanda. Los escaneos ejecutados sobre `C:\Empresa` confirmaron un entorno completamente limpio, con cero amenazas ni programas potencialmente no deseados detectados.
+
+Respecto al software corporativo, se inventariaron las aplicaciones instaladas, se actualizó Inkscape a la versión 1.4.4 mediante `winget` y se desinstaló LibreCAD al resultar innecesario para la actividad de la empresa. Además, se desplegaron herramientas gratuitas y de código abierto como VLC Media Player y Notepad++ (validado tanto en versión instalable como portable), y se dejaron exportados los informes financieros (`Ventas.ods` y `Ventas.pdf`) en `C:\Empresa\Informes`.
+
+Todas estas intervenciones se ejecutaron respetando los servicios, controladores y componentes de la infraestructura IsardVDI, verificando al cierre que el resto de aplicaciones corporativas operan con total normalidad y sin incidencias.
