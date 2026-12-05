@@ -1,5 +1,5 @@
 # PROYECTO 03
-
+#### Iván Gimeno Montoya
 ## Actividad 1. Inventario y clasificación del software
 **Realiza un inventario de las principales aplicaciones instaladas en el equipo.**
 
@@ -332,13 +332,10 @@ Guarda ambos archivos en la carpeta Informes .
 
 **Indica qué formatos admite, qué licencia utiliza y qué utilidad podría tener dentro de la empresa.**
 
-# VLC Media Player en el entorno empresarial
-
 **VLC Media Player** es uno de los reproductores multimedia más versátiles y utilizados tanto a nivel doméstico como corporativo.
 
----
 
-## 1. Formatos que admite
+#### 1. Formatos que admite
 
 Su mayor ventaja es que **incluye sus propios códecs internos**, por lo que no depende de instalar paquetes externos en los equipos de la empresa. Soporta prácticamente cualquier archivo multimedia existente:
 
@@ -347,9 +344,8 @@ Su mayor ventaja es que **incluye sus propios códecs internos**, por lo que no 
 * **Subtítulos y listas:** SRT, ASS/SSA, SUB, VTT, M3U, PLS, XSPF.
 * **Protocolos de red y streaming:** HTTP/HTTPS, RTSP, RTP, UDP, MMS, HLS (M3U8) y emisiones multicast.
 
----
 
-## 2. Licencia que utiliza
+#### 2. Licencia que utiliza
 
 * **Licencia:** **GNU General Public License v2.0 (GPLv2)** (o posterior, según componentes).
 * **Implicaciones para la empresa:**
@@ -358,9 +354,7 @@ Su mayor ventaja es que **incluye sus propios códecs internos**, por lo que no 
   * No contiene publicidad, telemetría invasiva ni software adicional oculto (*adware*).
   * Solo impone obligaciones legales si la empresa modifica su código fuente y redistribuye esa versión alterada (en cuyo caso debe liberar también el código modificado). Para uso interno estándar no exige ninguna gestión legal.
 
----
-
-## 3. Utilidad dentro de la empresa
+#### 3. Utilidad dentro de la empresa
 
 En un entorno corporativo, VLC va mucho más allá de reproducir vídeos locales:
 
@@ -371,8 +365,8 @@ En un entorno corporativo, VLC va mucho más allá de reproducir vídeos locales
 * **Grabación de pantalla y captura de dispositivos:** Permite grabar demostraciones rápidas de escritorio o capturar señal desde tarjetas capturadoras o webcams sin instalar herramientas adicionales.
 * **Despliegue masivo sencillo:** Dispone de instaladores silenciosos (`.msi` y parámetros `/S` en `.exe`), lo que facilita su distribución centralizada mediante herramientas como Microsoft Intune, SCCM o GPO.
 
-# Actividad 8. Actualización y desinstalación de aplicaciones
-## 8.1. Actualización
+## Actividad 8. Actualización y desinstalación de aplicaciones
+### 8.1. Actualización
 **Comprueba mediante winget las actualizaciones disponibles**.
 
 ![alt text](image-57.png)
@@ -405,7 +399,7 @@ El funcionamiento es fluido y correto.
 
 ![alt text](image-44.png)
 
-## 8.2. Desinstalación
+### 8.2. Desinstalación
 **La empresa ha decidido que no necesita LibreCAD en este equipo**.
 
 1. Comprueba que LibreCAD está instalado y funciona.
@@ -492,7 +486,7 @@ Principales razones:
 - The Document Foundation. (s. f.). *Guía de LibreOffice Calc*. https://documentation.libreoffice.org/es/documentacion-en-espanol/
 - VideoLAN. (s. f.). *VLC media player documentation*. https://www.videolan.org/doc/
 
-# Conclusión sobre el estado final del equipo
+## Conclusión sobre el estado final del equipo
 
 Tras completar las tareas de auditoría, limpieza, actualización y despliegue de software en el entorno virtual con Windows 11, el equipo queda en un estado óptimo y listo para su uso profesional.
 
