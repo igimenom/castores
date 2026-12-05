@@ -115,17 +115,18 @@ Estas herramientas garantizan la libertad de uso para cualquier fin (incluido el
 
 ## Actividad 3. Compresión y protección de archivos
 
-Descarga e instala 7-Zip desde su página oficial.
 
-Realiza las siguientes operaciones:
+**Descarga e instala 7-Zip desde su página oficial.**
+
+**Realiza las siguientes operaciones**:
 
 1. Comprime la carpeta Documentacion en formato ZIP.
 
-![alt text](image-3.png)
+![alt text](image-4.png)
 
 2. Comprime la misma carpeta en formato 7z.
 
-![alt text](image-4.png)
+![alt text](image-3.png)
 
 3. Compara el tamaño de los archivos obtenidos.
 
@@ -144,9 +145,9 @@ Realiza las siguientes operaciones:
 ![alt text](image-8.png)
 
 ## Actividad 4. Análisis y limpieza del almacenamiento
-Descarga e instala TreeSize Free o una herramienta equivalente.
+**Descarga e instala TreeSize Free o una herramienta equivalente**.
 
-Realiza un análisis de la carpeta C:\Empresa .
+**Realiza un análisis de la carpeta C:\Empresa**.
 
 1. Identifica las carpetas que más espacio ocupan.
 
@@ -183,9 +184,9 @@ originales.
 
 ## Actividad 5. Recuperación de archivos eliminados
 
-Descarga e instala Recuva o una herramienta equivalente de recuperación de archivos.
+**Descarga e instala Recuva o una herramienta equivalente de recuperación de archivos**.
 
-En la carpeta Administracion encontrarás el archivo Facturacion.txt.
+**En la carpeta Administracion encontrarás el archivo Facturacion.txt**.
 
 1. Comprueba el contenido del archivo.
 
@@ -209,7 +210,7 @@ unidad analizada.
 
 Responde:
 - **¿Se ha podido recuperar el archivo?**  
-Sí, el archivo `Facturacion.txt` se ha podido localizar y recuperar con éxito junto con su contenido original.
+Sí, el archivo se ha podido localizar y recuperar con éxito junto con su contenido original.
 
 - **¿Por qué es posible recuperar determinados archivos eliminados?**  
 Al eliminar un archivo de forma permanente (`Mayús + Supr`), el sistema operativo no borra físicamente los datos del disco duro de inmediato. En su lugar, elimina la referencia en la tabla de asignación de archivos (como la MFT en NTFS) y marca esos sectores como **espacio libre disponible** para ser reutilizado. Mientras esa zona no sea ocupada por nueva información, los datos permanecen intactos y herramientas como Recuva pueden reconstruirlos.
@@ -223,7 +224,7 @@ Al eliminar un archivo de forma permanente (`Mayús + Supr`), el sistema operati
 - **¿Por qué es recomendable recuperar los archivos en una unidad diferente?**  
 Para **evitar la sobrescritura**. Si guardas el archivo recuperado en la misma partición o disco que estás analizando, el sistema operativo podría escribir ese archivo (o los temporales del proceso) exactamente sobre los sectores donde aún residen otros archivos eliminados que aún no han sido rescatados, destruyéndolos permanentemente.
 ## Actividad 6. Seguridad del equipo
-Comprueba el estado de Microsoft Defender:
+**Comprueba el estado de Microsoft Defender**:
 * Protección antivirus.
 
 ![alt text](image-24.png)
@@ -236,8 +237,7 @@ Comprueba el estado de Microsoft Defender:
 
 ![alt text](image-26.png)
 
-
-Descarga e instala Malwarebytes Free o una herramienta equivalente de análisis bajo demanda.
+**Descarga e instala Malwarebytes Free o una herramienta equivalente de análisis bajo demanda**.
 
 1. Comprueba que la herramienta está actualizada.
 
@@ -250,6 +250,7 @@ Descarga e instala Malwarebytes Free o una herramienta equivalente de análisis 
 3. Interpreta los resultados obtenidos.
 
 No se detectaron amenazas. Especifica los PUP (Potentially Unwanted Program), que son programas potencialmente no deseados y los PUM (Potentially Unwanted Modification) modificaciones que se hacen de forma malintencionada. En este caso, estamos limpios según el análisis.
+
 4. Compara las funcionalidades de la herramienta instalada con Microsoft Defender.
 
 | Característica | Microsoft Defender | Malwarebytes Free |
@@ -281,9 +282,9 @@ Qué sí recomiendo para una empresa:
 ## Actividad 7. Software ofimático y de utilidad general
 ### 7.1. LibreOffice Calc
 
-En la carpeta Administracion encontrarás el archivo Ventas.csv.
+**En la carpeta Administracion encontrarás el archivo ``Ventas.csv``**.
 
-Ábrelo con LibreOffice Calc y realiza las siguientes operaciones:
+**Ábrelo con LibreOffice Calc y realiza las siguientes operaciones**:
 
 1. Importa correctamente los datos.
 
@@ -372,14 +373,15 @@ En un entorno corporativo, VLC va mucho más allá de reproducir vídeos locales
 
 # Actividad 8. Actualización y desinstalación de aplicaciones
 ## 8.1. Actualización
-Comprueba mediante winget las actualizaciones disponibles.
+**Comprueba mediante winget las actualizaciones disponibles**.
 
 ![alt text](image-57.png)
 
-Actualiza Inkscape. Si no tiene actualizaciones disponibles, selecciona otra aplicación de usuario que pueda actualizarse.
+**Actualiza Inkscape. Si no tiene actualizaciones disponibles, selecciona otra aplicación de usuario que pueda actualizarse**.
 
-Registra:
+**Registra**:
 * Versión inicial.
+
 1.4.2
 
 ![alt text](image-40.png)
@@ -392,6 +394,7 @@ Hacemos en powershell winget install Inskscape, entonces se desinstala la antigu
 ![alt text](image-42.png)
 
 * Versión final.
+
 1.4.4
 
 ![alt text](image-43.png)
@@ -403,7 +406,7 @@ El funcionamiento es fluido y correto.
 ![alt text](image-44.png)
 
 ## 8.2. Desinstalación
-La empresa ha decidido que no necesita LibreCAD en este equipo.
+**La empresa ha decidido que no necesita LibreCAD en este equipo**.
 
 1. Comprueba que LibreCAD está instalado y funciona.
 
