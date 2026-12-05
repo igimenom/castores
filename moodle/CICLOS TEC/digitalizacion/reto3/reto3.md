@@ -363,7 +363,6 @@ En un entorno corporativo, VLC va mucho más allá de reproducir vídeos locales
 * **Transmisión en red interna (Streaming / Multicast):** Puede emitir vídeo o audio por la red local hacia múltiples equipos simultáneamente (útil para formación interna, comunicados corporativos, eventos o pantallas informativas / cartelería digital básica).
 * **Conversión y extracción rápida de formatos:** Sirve para convertir vídeos pesados a formatos más ligeros (por ejemplo, a MP4 H.264) para enviarlos por correo o subirlos a la intranet, así como para extraer solo el audio de una reunión grabada.
 * **Grabación de pantalla y captura de dispositivos:** Permite grabar demostraciones rápidas de escritorio o capturar señal desde tarjetas capturadoras o webcams sin instalar herramientas adicionales.
-* **Despliegue masivo sencillo:** Dispone de instaladores silenciosos (`.msi` y parámetros `/S` en `.exe`), lo que facilita su distribución centralizada mediante herramientas como Microsoft Intune, SCCM o GPO.
 
 ## Actividad 8. Actualización y desinstalación de aplicaciones
 ### 8.1. Actualización
@@ -417,11 +416,13 @@ El funcionamiento es fluido y correto.
 ![alt text](image-48.png)
 
 4. Verifica si se conservan archivos o configuraciones de la aplicación.
+
 Al parecer si se conserva el archivo librecad.alias en la carpeta AppData.
 
 ![alt text](image-50.png)
 
 5. Comprueba que el resto de las aplicaciones siguen funcionando correctamente.
+
 El resto de aplicaciones sigue funcionando con normalidad.
 
 ![alt text](image-51.png)
@@ -464,15 +465,13 @@ Más allá de ese detalle, no hay ninguna diferencia visible entre ambas, simple
 
 ![alt text](image-56.png)
 
-**Configuramos el modo oscuro, en ambas aplicaciones. Comprobamos que en ambas versiones se guarda la configuración.**
+Configuramos el modo oscuro, en ambas aplicaciones. Comprobamos que en ambas versiones se guarda la configuración.
 
 **Explica en qué situaciones profesionales sería recomendable utilizar aplicaciones portables.**
 
 Principales razones:
-* Sin instalación ni permisos: Funcionan con solo descargarlos y ejecutarlos, lo que permite usarlos en ordenadores bloqueados donde no tienes permisos de administrador.
-* Máxima movilidad: Se pueden guardar y ejecutar directamente desde memorias externas (USB, tarjetas SD, discos duros), permitiéndote llevar tus herramientas a cualquier PC sin depender de Internet ni perder tiempo instalando.
-* Ahorro de espacio y rendimiento: Al ejecutarse desde dispositivos externos y no instalarse en el equipo, liberan almacenamiento interno y evitan que el ordenador se vuelva lento por acumular programas.
-* No alteran el sistema: Guardan su configuración en su propia carpeta sin modificar el registro de Windows, lo que previene errores y problemas de estabilidad en el PC.
+* **Máxima movilidad**: Se pueden guardar y ejecutar directamente desde memorias externas (USB, tarjetas SD, discos duros), permitiéndote llevar tus herramientas a cualquier PC sin depender de Internet ni perder tiempo instalando.
+* **No alteran el sistema**: Guardan su configuración en su propia carpeta sin modificar el registro de Windows, lo que previene errores y problemas de estabilidad en el PC.
 
 # Referencias a la documentación consultada.
 
