@@ -23,14 +23,47 @@ SELECT COUNT(*) FROM gol;
 
 -- 1 · Los goles del partido 6, ordenados por minuto: minuto, nombre y dorsal del goleador · filas:
 
+select
+    gol.minuto,
+    jugador.nombre,
+    jugador.dorsal
+from gol
+inner JOIN
+    jugador on gol.id_jugador = jugador.id_jugador
+where gol.id_partido = 6
+order by gol.minuto
+
 
 -- 2 · Los jugadores de los equipos de Zaragoza: equipo, dorsal, nombre y posición,
 --     ordenados por equipo y dorsal · filas:
 
+select
+    equipo.nombre as nombre_equipo,
+    jugador.dorsal,
+    jugador.nombre,
+    jugador.posicion
+from equipo
+inner join
+    jugador on jugador.id_equipo = equipo.id_equipo
+where equipo.ciudad = "Zaragoza"
+order by
+    equipo.id_equipo,
+    jugador.dorsal
 
 -- 3 · Los partidos de la jornada 4 con el nombre del local, el resultado y el nombre del
 --     visitante · filas:
 
+select
+    equipo.nombre,
+    if(partido.goles_local - partido.goles_visitante > 0, "ganado", (if(partido.goles_local - partido.goles_visitante < 0, "perdido", "empate"))) as resultado,
+    equipo.nombre
+from
+    partido
+inner join
+    equipo on equipo.id_equipo = partido.id_local,
+    equipo on equipo.id_equipo = partido.id_visitante
+where jornada = 4
+    
 
 -- 4 · Los partidos que ha ganado el equipo local: jornada, los dos nombres y el resultado,
 --     ordenados por jornada · filas:
