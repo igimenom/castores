@@ -53,23 +53,32 @@ order by
 -- 3 · Los partidos de la jornada 4 con el nombre del local, el resultado y el nombre del
 --     visitante · filas:
 
-select
-    equipo.nombre,
-    if(partido.goles_local - partido.goles_visitante > 0, "ganado", (if(partido.goles_local - partido.goles_visitante < 0, "perdido", "empate"))) as resultado,
-    equipo.nombre
-from
-    partido
-inner join
-    equipo on equipo.id_equipo = partido.id_local,
-    equipo on equipo.id_equipo = partido.id_visitante
-where jornada = 4
+SELECT 
+    el.nombre AS local,
+    CONCAT(p.goles_local, ' - ', p.goles_visitante) AS resultado,
+    ev.nombre AS visitante
+FROM partido p
+INNER JOIN equipo el ON p.id_local = el.id_equipo
+INNER JOIN equipo ev ON p.id_visitante = ev.id_equipo
+WHERE p.jornada = 4;
     
 
 -- 4 · Los partidos que ha ganado el equipo local: jornada, los dos nombres y el resultado,
 --     ordenados por jornada · filas:
 
+select
+    jornada,
+    el.nombre as local,
+    ev.nombre as visitante,
+    CONCAT(p.goles_local, '-', p.goles_visitante) as resultado
+from partido p
+inner join equipo el on p.id_local = el.id_equipo
+inner join equipo ev on p.id_visitante = ev.id_equipo
+where p.goles_local > p.goles_visitante
+order by jornada
 
 -- 5 · Goles marcados por cada equipo, con el nombre del equipo, de más a menos · filas:
+
 
 
 -- 6 · Los jugadores con 3 goles o más: nombre, equipo y goles, de más a menos · filas:
