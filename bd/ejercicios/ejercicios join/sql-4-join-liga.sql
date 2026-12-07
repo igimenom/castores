@@ -94,3 +94,4 @@ order by jornada
 
 -- 8 · Los jugadores que no han marcado ningún gol: equipo, nombre y posición · filas:
 
+
