@@ -80,9 +80,25 @@ order by jornada
 -- 5 · Goles marcados por cada equipo, con el nombre del equipo, de más a menos · filas:
 
 
+SELECT 
+    e.nombre AS equipo,
+    COUNT(g.id_gol) AS total_goles
+FROM equipo e
+INNER JOIN jugador j ON e.id_equipo = j.id_equipo
+INNER JOIN gol g ON j.id_jugador = g.id_jugador
+GROUP BY e.id_equipo, e.nombre
+ORDER BY total_goles DESC;
 
 -- 6 · Los jugadores con 3 goles o más: nombre, equipo y goles, de más a menos · filas:
 
+select
+    jugador.nombre,
+    equipo.nombre,
+    count(gol.id_gol) as total_goles
+from jugador
+inner join equipo ON jugador.id_jugador = equipo.id_jugador
+inner join gol on jugador.id_jugador = gol.id_jugador
+order by total_goles desc;
 
 -- =====================================================================
 -- Composición externa: LEFT JOIN
@@ -91,6 +107,13 @@ order by jornada
 -- 7 · Cada equipo con los partidos que ha jugado en casa y los goles que ha marcado como
 --     local. Tienen que salir los seis, con 0 y no con NULL · filas:
 
+select
+    equipo.nombre,
+    count(partido.id_local),
+    sum(partido.goles_local)
+from partido
+left join equipo on partido.id_locaL = equipo.id_equipo
+group by equipo.nombre;
 
 -- 8 · Los jugadores que no han marcado ningún gol: equipo, nombre y posición · filas:
 
