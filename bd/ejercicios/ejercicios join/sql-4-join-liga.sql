@@ -117,4 +117,11 @@ group by equipo.nombre;
 
 -- 8 · Los jugadores que no han marcado ningún gol: equipo, nombre y posición · filas:
 
-
+SELECT 
+    e.nombre AS equipo,
+    j.nombre AS jugador,
+    j.posicion
+FROM jugador j
+INNER JOIN equipo e ON j.id_equipo = e.id_equipo
+LEFT JOIN gol g ON j.id_jugador = g.id_jugador
+WHERE g.id_gol IS NULL;
