@@ -157,9 +157,13 @@ Sí, **siempre que sea más favorable para el trabajador**. El convenio colectiv
 
 ## MISIÓN 4: ¡Cuidado con los falsos autónomos!
 
-**Situación propuesta:** TECHNET propone que Carlos se dé de alta como autónomo, aunque seguirá trabajando de lunes a viernes, utilizando los equipos de la empresa, cumpliendo el horario establecido y siguiendo las órdenes de su jefe.
+La dirección de TECHNET propone que Carlos se dé de alta como autónomo, aunque seguirá trabajando de lunes a viernes, utilizando los equipos de la empresa, cumpliendo el horario establecido y siguiendo las órdenes de su jefe.
 
-**¿Consideráis que esta situación es realmente un trabajo autónomo?** ❌ **No.** Esta es la definición clásica de **falso autónomo**.
+**Pregunta clave**:
+
+**¿Consideráis que esta situación es realmente un trabajo autónomo? Justificad vuestra respuesta y explicad qué problema podría tener la empresa.**
+
+No. Esta es la definición clásica de **falso autónomo**.
 
 **Justificación:**
 
