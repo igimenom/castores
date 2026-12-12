@@ -33,6 +33,8 @@ Andrea desarrolla aplicaciones y páginas web por cuenta propia. Tiene varios cl
 
 #### ¿Existe una relación laboral por cuenta ajena o se trata de un trabajador autónomo?
 
+Relación laboral por cuenta ajena.
+
 Carlos trabaja de lunes a viernes, de 8:00 a 15:00, tiene un salario mensual y recibe instrucciones de su responsable técnico sobre las tareas que debe realizar. Utiliza los servidores y equipos de la empresa.
 
 #### ¿Quién organiza y dirige el trabajo?
