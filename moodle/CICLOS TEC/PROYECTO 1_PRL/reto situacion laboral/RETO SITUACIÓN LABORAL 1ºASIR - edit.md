@@ -1,4 +1,6 @@
 # RETO: ¿Trabajador por cuenta ajena o autónomo?
+#### Grupo Castores S.L.
+#### Iván Gimeno, Javier Martínez, Marcos Sánchez, Bruno Coscojuela y Moha
 ## Contexto
 TECHNET SOLUTIONS es una empresa dedicada a la administración de sistemas informáticos, mantenimiento de servidores, instalación de redes y soporte técnico a otras empresas.
 
