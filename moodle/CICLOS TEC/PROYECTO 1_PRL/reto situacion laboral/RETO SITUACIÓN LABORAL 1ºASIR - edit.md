@@ -62,7 +62,7 @@ Salario. Cobra una cantidad fija mensual independientemente de cuántas tareas c
 
 #### ¿Existe una relación laboral por cuenta ajena o se trata de un trabajador autónomo?
 
-**Trabajador autónomo.**
+Trabajadora autónoma.
 
 Laura tiene su propia empresa de consultoría informática. TECHNET la contrata para realizar una auditoría de seguridad. Ella decide cómo organizar su trabajo, utiliza sus propios medios y factura sus servicios.
 
@@ -87,7 +87,7 @@ Factura. Laura emite una factura por el servicio de auditoría realizada.
 
 #### ¿Existe una relación laboral por cuenta ajena o se trata de un trabajador autónomo?
 
-**Relación laboral por cuenta ajena.** 
+Relación laboral por cuenta ajena.
 
 Marcos trabaja para TECHNET instalando y configurando redes. Tiene un horario establecido, cobra una nómina mensual y su jefe le asigna los clientes y las instalaciones que debe realizar.
 
