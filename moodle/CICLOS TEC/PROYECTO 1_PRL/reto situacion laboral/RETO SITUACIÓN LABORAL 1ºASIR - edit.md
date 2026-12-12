@@ -184,7 +184,7 @@ Si TECHNET obliga a Carlos a trabajar como autónomo pero con condiciones de emp
 
 ---
 
-## MISIÓN FINAL: Propuesta de contratación para TECHNET
+## MISIÓN FINAL: Diseña la plantilla de TECHNET
 
 ### Propuesta:
 
