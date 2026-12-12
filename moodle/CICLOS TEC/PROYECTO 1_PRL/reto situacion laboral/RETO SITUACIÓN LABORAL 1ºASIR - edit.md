@@ -50,9 +50,9 @@ Salario. Cobra una cantidad fija mensual independientemente de cuántas tareas c
 - **Ventajas:** Estabilidad contractual, seguridad social completa, vacaciones pagadas, formación cubierta por la empresa, percepción de salario fijo y predecible.
 - **Inconvenientes:** Menor flexibilidad horaria, subordinación, dependencia de la empresa, posibilidad de despido.
 
-> **Concepto técnico**: La **estabilidad contractual** es el principio que protege la continuidad de un contrato y evita su ruptura arbitraria o injustificada. 
+> **Concepto técnico**: La *estabilidad contractual* es el principio que protege la continuidad de un contrato y evita su ruptura arbitraria o injustificada. 
 
-> **Concepto técnico**: **Relación laboral por cuenta ajena** es aquella en la que una persona presta sus servicios a una empresa de manera subordinada, a cambio de una retribución, y quedando subordinada al poder de dirección de la empresa.
+> **Concepto técnico**: *Relación laboral por cuenta ajena* es aquella en la que una persona presta sus servicios a una empresa de manera subordinada, a cambio de una retribución, y quedando subordinada al poder de dirección de la empresa.
 
 ### CASO B. La especialista en ciberseguridad
 
@@ -77,7 +77,7 @@ Factura. Laura emite una factura por el servicio de auditoría realizada.
 #### ¿Qué ventajas e inconvenientes puede tener esta modalidad para el trabajador?
 
 - **Ventajas:** Flexibilidad total para elegir proyectos, puede trabajar con varios clientes simultáneamente, potencial de ingresos mayores si capta buenos proyectos, total autonomía en la toma de decisiones.
-- **Inconvenientes:** No tiene vacaciones pagadas, debe gestionar él mismo su seguridad social y tributación, falta de estabilidad contractual, riesgo de no tener clientes próximos.
+- **Inconvenientes:** No tiene vacaciones pagadas, debe gestionar ella misma su seguridad social y tributación, falta de estabilidad contractual, riesgo de no tener clientes próximos.
 
 ### CASO C. El técnico de redes
 
@@ -102,7 +102,7 @@ Salario. Cobran nómina mensual fija.
 #### ¿Qué ventajas e inconvenientes puede tener esta modalidad para el trabajador?
 
 - **Ventajas:** Igual que el CASO A: estabilidad, seguridad social, vacaciones, salario fijo.
-- **Inconvenientes:** Mismo CASO A: poca flexibilidad, subordinación, dependencia.
+- **Inconvenientes:** Ídem CASO A: poca flexibilidad, subordinación, dependencia.
 
 > **Concepto técnico:** *Relación laboral por cuenta ajena* — misma definición que el CASO A. La clave aquí es que Marcos está integrado en la organización de TECHNET, con horario y dependencia directa.
 
@@ -131,7 +131,7 @@ Factura. Andrea emite facturas a cada cliente por los proyectos realizados.
 - **Ventajas:** Máxima flexibilidad: elige proyectos, clientes, horario y lugar de trabajo. Puede compaginar varios proyectos Simultáneamente.
 - **Inconvenientes:** Igual que el CASO B: no hay vacaciones pagadas, debe gestionar su propia seguridad social e impuestos, inestabilidad económica, riesgo de tener sequía de proyectos.
 
-## MISIÓN 3: ¿Por qué necesitan un contrato de trabajo Carlos y Marta?
+## MISIÓN 3: El contrato de trabajo
 
 **¿Por qué necesitan un contrato de trabajo?**
 
@@ -141,15 +141,15 @@ Porque, según la legislación española (especialmente el **Estatuto de los Tra
 2. **Los derechos del trabajador** (vacaciones, formación, seguridad social)
 3. **Las obligaciones de la empresa** (pagar el salario, dar de alta en la SS, cumplir el convenio colectivo)
 
-Sin un contrato, no se pueden hacer cumplir muchos derechos laborales y la empresa se exponía a sanciones inspeccionísticas. El contrato no es solo un trámite administrativo: es la **protección real** del trabajador.
+Sin un contrato, no se pueden hacer cumplir muchos derechos laborales y la empresa se expondría a sanciones. El contrato no es solo un trámite administrativo: es la **protección real** del trabajador.
 
 **¿Puede el contrato mejorar las condiciones establecidas en el convenio colectivo?**
 
-Sí, **siempre que sea más favorable para el trabajador**. El convenio colectivo es el "suelo mínimo" de condiciones (no se pueden pisar abajo), pero la empresa y los sindicatos pueden negociar condiciones superiores (mejor salario, más días de formación, etc.). Si el contrato ofreciera menos vacaciones o un salario inferior al convenio, sería nulo esa parte y aplicaría el convenio.
+Sí, el convenio colectivo determina las condiciones mínimas, pero la empresa y los sindicatos pueden negociar condiciones superiores (mejor salario, más días de formación, etc.). Si el contrato ofreciera menos vacaciones o un salario inferior al convenio, sería nulo esa parte y aplicaría el convenio.
 
 **¿Puede establecer condiciones peores que las reconocidas por las normas laborales aplicables?**
 
-**No.** Las normas laborales (Estatuto de los Trabajadores, Convenio Colectivo, Ley) son de **orden público**. Esto significa que la empresa y el trabajador no pueden acordar condiciones peores por contrato, porque esa cláusula sería nula de pleno derecho. Lo único que pueden negociar es mejorar esas condiciones, nunca empeorarlas.
+No. Las normas laborales (Estatuto de los Trabajadores, Convenio Colectivo, Ley) son de orden público. Esto significa que la empresa y el trabajador no pueden acordar condiciones peores por contrato, porque esa cláusula sería nula de pleno derecho (careciendo de validez). Lo único que pueden negociar es mejorar esas condiciones, nunca empeorarlas.
 
 > **Nota legal:** Art. 1.1 del **Estatuto de los Trabajadores**: "Las condiciones de trabajo no podrán empeorar las reconocidas por las normas laborales aplicables, salvo los supuestos de mejora recogidos en los convenios colectivos."
 
@@ -163,7 +163,7 @@ La dirección de TECHNET propone que Carlos se dé de alta como autónomo, aunqu
 
 **¿Consideráis que esta situación es realmente un trabajo autónomo? Justificad vuestra respuesta y explicad qué problema podría tener la empresa.**
 
-No. Esta es la definición clásica de **falso autónomo**.
+No. Esta es la definición clásica de falso autónomo.
 
 **Justificación:**
 
@@ -174,9 +174,9 @@ No. Esta es la definición clásica de **falso autónomo**.
 
 **Problema que podría tener la empresa:**
 
-Si TECHNET obliga a Carlos a trabajar como autónomo pero con condiciones de empleado, la **Inspección de Trabajo** podría considerar que existe una **relación laboral encubierta**. Las consecuencias para la empresa serían:
+Si TECHNET obliga a Carlos a trabajar como autónomo pero con condiciones de empleado, la Inspección de Trabajo podría considerar que existe una relación laboral encubierta. Las consecuencias para la empresa serían:
 
-- **Multas económicas** muy elevadas (pueden alcanzar los 10.000€+ por trabajador).
+- **Multas económicas** muy elevadas (hasta más de 10.000€ por trabajador).
 - **Obligación de regularizar** la relación: contratar a Carlos en nómina con todos los derechos correspondientes (seguridad social, vacaciones, paro, etc.).
 - **Responsabilidad solidaria**: la empresa podría tener que pagar tanto las cotizaciones defraudadas como los intereses de demora.
 
@@ -190,10 +190,10 @@ Si TECHNET obliga a Carlos a trabajar como autónomo pero con condiciones de emp
 
 | Puesto | Modalidad de contratación | Justificación |
 |--------|--------------------------|---------------|
-| **2 administradores de sistemas** | **Trabajadores por cuenta ajena** (contrato laboral) | • Necesitan estar integrados en la infraestructura de TECHNET<br>• El horario y la disponibilidad inmediata son críticos para el soporte 24/7<br>• Manejo de datos y sistemas críticos requiere responsabilidad directa de la empresa<br>• Análogo al CASO A y CASO C: horario fijo, uso de medios ajenos, indicaciones del jefe |
-| **1 técnico de redes** | **Trabajador por cuenta ajena** (contrato laboral) | • Igual que Marcos en el CASO C: instalación y configuración con horario asignado<br>• El cliente y las instalaciones las decide la empresa<br>• Requiere presencia física en ubicaciones determinadas |
-| **1 especialista en ciberseguridad** | **Trabajador autónomo** (contrato de servicios) | • Análogo al CASO B (Laura): auditoría puntual, ella decide cómo organizar el trabajo<br>• No necesita horario fijo ni presencia diaria en oficinas<br>• Puede facturar por proyecto/auditón<br>• Tiene conocimientos propios y herramientas propias |
-| **1 desarrollador web** | **Trabajador autónomo** (contrato de servicios) | • Análogo al CASO D (Andrea): desarrollo de aplicaciones y páginas<br>• Puede trabajar desde cualquier lugar y fijar sus horarios<br>• Múltiples clientes potenciales, no necesita estar "enganchado" a TECHNET full-time<br>• Entregables por proyecto, no presencia continua |
+| **2 administradores de sistemas** | **Trabajadores por cuenta ajena** (contrato laboral) | • Necesitan estar integrados en la infraestructura de TECHNET<br>• El horario y la disponibilidad inmediata son críticos para el soporte 24/7<br>• Manejo de datos y sistemas críticos requiere responsabilidad directa de la empresa|
+| **1 técnico de redes** | **Trabajador por cuenta ajena** (contrato laboral) | • Instalación y configuración con horario asignado<br>• El cliente y las instalaciones las decide la empresa<br>• Requiere presencia física en ubicaciones determinadas |
+| **1 especialista en ciberseguridad** | **Trabajador autónomo** (contrato de servicios) | • Auditoría puntual, ella decide cómo organizar el trabajo<br>• No necesita horario fijo ni presencia diaria en oficinas<br>• Puede facturar por proyecto<br>• Tiene conocimientos propios y herramientas propias |
+| **1 desarrollador web** | **Trabajador autónomo** (contrato de servicios) | • Desarrollo de aplicaciones y páginas bajo pedido<br>• Puede trabajar desde cualquier lugar y fijar sus horarios<br>• Múltiples clientes potenciales, no necesita estar trabajando continuamente en la misma empresa<br>• Entregables por proyecto, no presencia continua en la misma empresa |
 
 ### Conclusión final:
 
@@ -201,10 +201,8 @@ Si TECHNET obliga a Carlos a trabajar como autónomo pero con condiciones de emp
 
 Porque la confusión entre ambas figuras tiene consecuencias reales para todos:
 
-1. **Para el trabajador:** Si te clasifican erróneamente como autónomo siendo en realidad empleado, te pierdes **derechos fundamentales**: vacaciones pagadas, jornada máxima legal, seguridad social completa, formación cubierta por la empresa, protección frente a despidos, seguro de accidentes laboral, paro por desempleo, etc. Es la diferencia entre tener una nómina estable y tener que preocuparte tú solo de pagar tu propia seguridad social y tributación.
+1. **Para el trabajador:** Si te clasifican erróneamente como autónomo siendo en realidad empleado, te pierdes derechos fundamentales: vacaciones pagadas, jornada máxima legal, seguridad social completa, formación cubierta por la empresa, protección frente a despidos, seguro de accidentes laboral, paro por desempleo, etc. Es la diferencia entre tener una nómina estable y tener que preocuparte tú solo de pagar tu propia seguridad social y tributación.
 
-2. **Para la empresa:** Clasificar erróneamente a trabajadores trae **sanciones gravísimas** por parte de la Inspección de Trabajo (multas que pueden quebrar a una pyme), obligación de pagar todas las cotizaciones sociales defraudadas con intereses muy altos, y reputación dañada frente a la plantilla y el mercado.
+2. **Para la empresa:** Clasificar erróneamente a trabajadores trae sanciones gravísimas por parte de la Inspección de Trabajo (multas que pueden quebrar a una pyme), obligación de pagar todas las cotizaciones sociales defraudadas con intereses muy altos, y reputación dañada frente a la plantilla y el mercado.
 
-3. **Para el sector de la tecnología:** Es especialmente delicado porque el mercado tiende a usar el "autónomo" como excusa para evitar responsabilidades laborales, pero la realidad técnica (horarios de soporte, uso de servidores ajenos, dependencia de un cliente único) suele demostrar que se trata de **relación laboral real**. La jurisprudencia es cada vez más clara: **si hay horario, jefe y medios ajenos, es laboral, aunque digas que eres autónomo.**
-
-**Reflexión tipo examen:** "Una empresa informática no puede ponerle horario, jefe y servidores a alguien y luego decir que es autónomo. Eso no es emprendeduría, es dependencia encubierta. La autonomía real significa que decides tú cuándo, cómo y con qué haces tu trabajo, no que la empresa te diga qué hacer pero tú firmas un papel de autónomo."
+3. **Para el sector de la tecnología:** Es especialmente delicado porque el mercado tiende a usar el "autónomo" como excusa para evitar responsabilidades laborales, pero la realidad técnica (horarios de soporte, uso de servidores ajenos, dependencia de un cliente único) suele demostrar que se trata de relación laboral real La jurisprudencia es cada vez más clara: si hay horario, jefe y medios ajenos, es laboral, aunque digas que eres autónomo.
