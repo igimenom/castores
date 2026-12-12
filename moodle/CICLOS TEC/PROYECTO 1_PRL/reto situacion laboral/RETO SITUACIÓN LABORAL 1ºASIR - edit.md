@@ -76,7 +76,7 @@ Factura. Laura emite una factura por el servicio de auditoría realizada.
 
 #### ¿Qué ventajas e inconvenientes puede tener esta modalidad para el trabajador?
 
-- **Ventajas:** Flexibilidad total para elegir proyectos, puede trabajar con varios clientes simultáneamente, potencial de ingresos mayores si capta buenos proyectos, autonomía decisional.
+- **Ventajas:** Flexibilidad total para elegir proyectos, puede trabajar con varios clientes simultáneamente, potencial de ingresos mayores si capta buenos proyectos, total autonomía en la toma de decisiones.
 - **Inconvenientes:** No tiene vacaciones pagadas, debe gestionar él mismo su seguridad social y tributación, falta de estabilidad contractual, riesgo de no tener clientes próximos.
 
 ### CASO C. El técnico de redes
