@@ -10,7 +10,10 @@ Una clínica veterinaria almacena los datos de los clientes. Los clientes pueden
 **El diagrama y, para cada relación, por qué es 1:N o N:M y dónde ha quedado la clave ajena. Las decisiones que habéis tomado y el enunciado no decía.**
 ![diseno](diseno.png)
 
-En este caso, 
+En este caso, todas las relaciones son 1:N. Revisemos:
+* Relacion `tiene`: un cliente puede tener ninguna o muchas mascotas (0:N) y una mascota *es tenida* o *poseída* por un cliente (1:1).  
+* Relación `acude`: una mascota acude a ninguna o muchas consultas (0:N) y una consulta la acude una mascota (1:1).
+* Relación `atiende`: un veterinario atiende ninguna o muchas consultas (0:N) y una consulta es atendida por un veterinario (1:1).
 
 ## 3. Las restricciones
 
