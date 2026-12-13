@@ -10,6 +10,8 @@ Una clínica veterinaria almacena los datos de los clientes. Los clientes pueden
 **El diagrama y, para cada relación, por qué es 1:N o N:M y dónde ha quedado la clave ajena. Las decisiones que habéis tomado y el enunciado no decía.**
 ![diseno](diseno.png)
 
+En este caso, 
+
 ## 3. Las restricciones
 
 **Cuáles pone el gestor (NOT NULL, UNIQUE, CHECK, claves ajenas) y cuáles no puede comprobar y por qué (teoría 4, apartado 4.6).**

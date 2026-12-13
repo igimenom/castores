@@ -10,7 +10,7 @@
         <mxCell id="x_kcdFYOX_JyMGwDD1Uy-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="VETERINARIO" vertex="1">
           <mxGeometry height="60" width="120" x="840" y="540" as="geometry" />
         </mxCell>
-        <mxCell id="x_kcdFYOX_JyMGwDD1Uy-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="MASCOSTAS" vertex="1">
+        <mxCell id="x_kcdFYOX_JyMGwDD1Uy-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="MASCOTAS" vertex="1">
           <mxGeometry height="60" width="120" x="280" y="540" as="geometry" />
         </mxCell>
         <mxCell id="x_kcdFYOX_JyMGwDD1Uy-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="CONSULTA" vertex="1">
