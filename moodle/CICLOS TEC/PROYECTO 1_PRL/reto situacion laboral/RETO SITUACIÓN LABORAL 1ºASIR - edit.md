@@ -139,7 +139,7 @@ Factura. Andrea emite facturas a cada cliente por los proyectos realizados.
 
 **¿Por qué necesitan un contrato de trabajo?**
 
-Porque, según la legislación española (especialmente el Estatuto de los Trabajadores, Art. 1 y siguientes), toda relación laboral por cuenta ajena debe quedarse reflejada por escrito en un contrato de trabajo. Esto es obligatorio para que queden claros:
+Porque, según la legislación española (especialmente el Estatuto de los Trabajadores, Art. 1 y siguientes), toda relación laboral por cuenta ajena debe quedarse reflejada por escrito (o de palabra) en un contrato de trabajo. Esto es obligatorio para que queden claros:
 
 1. **Las condiciones de empleo** (jornada, salario, funciones, lugar de trabajo)
 2. **Los derechos del trabajador** (vacaciones, formación, seguridad social)
