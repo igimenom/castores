@@ -155,8 +155,6 @@ Sí, el convenio colectivo determina las condiciones mínimas, pero la empresa y
 
 No. Las normas laborales (Estatuto de los Trabajadores, Convenio Colectivo, Ley) son de orden público. Esto significa que la empresa y el trabajador no pueden acordar condiciones peores por contrato, porque esa cláusula sería nula de pleno derecho (careciendo de validez). Lo único que pueden negociar es mejorar esas condiciones, nunca empeorarlas.
 
-> **Nota legal:** Art. 1.1 del **Estatuto de los Trabajadores**: "Las condiciones de trabajo no podrán empeorar las reconocidas por las normas laborales aplicables, salvo los supuestos de mejora recogidos en los convenios colectivos."
-
 ---
 
 ## MISIÓN 4: ¡Cuidado con los falsos autónomos!
