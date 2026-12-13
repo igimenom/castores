@@ -101,20 +101,18 @@ Por cuenta ajena. Marcos está subordinado al poder de dirección de TECHNET.
 
 #### ¿Existe un salario o factura por los servicios?
 
-Salario. Cobran nómina mensual fija.
+Salario. Cobra una nómina mensual fija.
 
 #### ¿Qué ventajas e inconvenientes puede tener esta modalidad para el trabajador?
 
 - **Ventajas:** Igual que el CASO A: estabilidad, seguridad social, vacaciones, salario fijo.
 - **Inconvenientes:** Ídem CASO A: poca flexibilidad, subordinación, dependencia.
 
-> **Concepto técnico:** *Relación laboral por cuenta ajena* — misma definición que el CASO A. La clave aquí es que Marcos está integrado en la organización de TECHNET, con horario y dependencia directa.
-
 ### CASO D. El desarrollador freelance
 
 #### ¿Existe una relación laboral por cuenta ajena o se trata de un trabajador autónomo?
 
-**Trabajador autónomo.**
+**Trabajadora autónoma.**
 
 Andrea desarrolla aplicaciones y páginas web por cuenta propia. Tiene varios clientes, establece sus tarifas y decide cuándo y dónde trabaja.
 
@@ -139,13 +137,13 @@ Factura. Andrea emite facturas a cada cliente por los proyectos realizados.
 
 **¿Por qué necesitan un contrato de trabajo?**
 
-Porque, según la legislación española (especialmente el **Estatuto de los Trabajadores**, Art. 1 y siguientes), toda relación laboral por cuenta ajena debe quedarse reflejada por escrito en un **contrato de trabajo**. Esto es obligatorio para que queden claros:
+Porque, según la legislación española (especialmente el Estatuto de los Trabajadores, Art. 1 y siguientes), toda relación laboral por cuenta ajena debe quedarse reflejada por escrito en un contrato de trabajo. Esto es obligatorio para que queden claros:
 
 1. **Las condiciones de empleo** (jornada, salario, funciones, lugar de trabajo)
 2. **Los derechos del trabajador** (vacaciones, formación, seguridad social)
 3. **Las obligaciones de la empresa** (pagar el salario, dar de alta en la SS, cumplir el convenio colectivo)
 
-Sin un contrato, no se pueden hacer cumplir muchos derechos laborales y la empresa se expondría a sanciones. El contrato no es solo un trámite administrativo: es la **protección real** del trabajador.
+Sin un contrato, no se pueden hacer cumplir muchos derechos laborales y la empresa se expondría a sanciones. El contrato no es solo un trámite administrativo: es la protección real del trabajador.
 
 **¿Puede el contrato mejorar las condiciones establecidas en el convenio colectivo?**
 
