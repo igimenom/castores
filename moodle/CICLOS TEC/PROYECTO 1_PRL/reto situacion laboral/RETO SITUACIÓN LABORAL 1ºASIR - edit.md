@@ -1,6 +1,8 @@
 # RETO: ¿Trabajador por cuenta ajena o autónomo?
+![](pasted-image-1.png)
 #### Grupo Castores S.L.
 #### Iván Gimeno, Javier Martínez, Marcos Sánchez, Bruno Coscojuela y Moha
+
 ## Contexto
 TECHNET SOLUTIONS es una empresa dedicada a la administración de sistemas informáticos, mantenimiento de servidores, instalación de redes y soporte técnico a otras empresas.
 
@@ -182,7 +184,7 @@ Si TECHNET obliga a Carlos a trabajar como autónomo pero con condiciones de emp
 - **Obligación de regularizar** la relación: contratar a Carlos en nómina con todos los derechos correspondientes (seguridad social, vacaciones, paro, etc.).
 - **Responsabilidad solidaria**: la empresa podría tener que pagar tanto las cotizaciones defraudadas como los intereses de demora.
 
-> **Concepto clave:** *Falso autónomo* — trabajador que, en la práctica, desempeña funciones propias de un empleado (horario, dependencia, medios ajenos) pero está dado de alta como autónomo para eludir responsabilidades laborales. La jurisprudencia española (especialmente la Sentencia del Tribunal Supremo 247/2015) cada vez es más estricta al respecto.
+> **Concepto clave:** *Falso autónomo* — trabajador que, en la práctica, desempeña funciones propias de un empleado (horario, dependencia, medios ajenos) pero está dado de alta como autónomo para eludir responsabilidades laborales. 
 
 ---
 
