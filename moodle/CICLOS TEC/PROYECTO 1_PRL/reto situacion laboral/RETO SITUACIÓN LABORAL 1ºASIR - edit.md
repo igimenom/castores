@@ -210,3 +210,6 @@ Porque la confusión entre ambas figuras tiene consecuencias reales para todos:
 2. **Para la empresa:** Clasificar erróneamente a trabajadores trae sanciones gravísimas por parte de la Inspección de Trabajo (multas que pueden quebrar a una pyme), obligación de pagar todas las cotizaciones sociales defraudadas con intereses muy altos, y reputación dañada frente a la plantilla y el mercado.
 
 3. **Para el sector de la tecnología:** Es especialmente delicado porque el mercado tiende a usar el "autónomo" como excusa para evitar responsabilidades laborales, pero la realidad técnica (horarios de soporte, uso de servidores ajenos, dependencia de un cliente único) suele demostrar que se trata de relación laboral real La jurisprudencia es cada vez más clara: si hay horario, jefe y medios ajenos, es laboral, aunque digas que eres autónomo.
+
+## Bibliografía
+* Inspección de Trabajo y Seguridad Social. (s. f.). *Campaña falsos autónomos*. Ministerio de Trabajo y Economía Social. https://oeitss.gob.es/comunicacion/campanas/campana-falsos-autonomos
