@@ -42,7 +42,7 @@ Son aquellas que pueden validarse de forma automática con los datos almacenados
 
     * En ``Cliente``: nombre, apellidos y al menos un medio de contacto (teléfono o correo).
 
-    * En ``Mascota``: nombre, especie y la clave ajena id_cliente (no puede haber mascotas huérfanas sin dueño).
+    * En ``Mascota``: nombre, especie y la clave ajena ``id_cliente`` (no puede haber mascotas huérfanas sin dueño).
 
     * En ``Veterinario``: nombre, apellidos y número de colegiado.
 
@@ -64,11 +64,11 @@ Son aquellas que pueden validarse de forma automática con los datos almacenados
 
 * Claves ajenas (``FOREIGN KEY`` / Integridad referencial):
 
-    * ``Mascota.id_cliente`` debe existir previamente en Cliente.
+    * ``Mascota.id_cliente`` debe existir previamente en ``Cliente``.
 
-    * ``Consulta.id_mascota`` debe existir en Mascota.
+    * ``Consulta.id_mascota`` debe existir en ``Mascota``.
 
-    * ``Consulta.id_veterinario`` debe existir en Veterinario.
+    * ``Consulta.id_veterinario`` debe existir en ``Veterinario``.
 
     * *Comportamiento al borrar*: por ejemplo, impedir borrar un cliente si tiene mascotas registradas (``ON DELETE RESTRICT``) o impedir borrar un veterinario si tiene consultas en el historial.
 
@@ -88,6 +88,8 @@ Son reglas de negocio o del mundo real que exceden las capacidades de las restri
 ## 4. El diccionario de datos
 
 **(teoría 4, apartado 9): una tabla por cada tabla, con columna, tipo, si admite nulos, si es clave y qué significa.**
+
+
 
 ## 5. Dónde ha guardado MariaDB las tablas
 
