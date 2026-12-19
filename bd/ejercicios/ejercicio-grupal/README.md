@@ -5,6 +5,12 @@
 
 Una clínica veterinaria almacena los datos de los clientes. Los clientes pueden tener varias mascotas. Las mascotas son atendidas en consultas. En cada consulta hay un veterinario.
 
+Atributos para cada tabla:
+* **Cliente**: dni_cliente (PK), nombre, teléfono
+* **Mascota**: id_mascota (PK), nombre, especie, fecha_nacimiento ?
+* **Consulta**: id_fecha (PK), motivo, importe
+* **Veterinario**: num_colegiado (PK), nombre
+
 ## 2. El diseño
 
 **El diagrama y, para cada relación, por qué es 1:N o N:M y dónde ha quedado la clave ajena. Las decisiones que habéis tomado y el enunciado no decía.**
@@ -17,11 +23,11 @@ En este caso, todas las relaciones son 1:N. Revisemos:
 
 En las relaciones 1:N, la clave ajena (FK) siempre pasa a la tabla del lado N (el lado de "muchos"):
 
-Relación ``tiene`` (``Cliente`` 1:N ``Mascota``): la clave ajena ``id_cliente`` (o ``dni_cliente``) va en la tabla ``Mascota``, porque cada mascota pertenece a un único cliente.
+Relación ``tiene`` (``Cliente`` 1:N ``Mascota``): la clave ajena ``dni_cliente`` va en la tabla ``Mascota``, porque cada mascota pertenece a un único cliente.
 
 Relación ``acude`` (``Mascota`` 1:N ``Consulta``): la clave ajena ``id_mascota`` va en la tabla ``Consulta``, porque cada consulta corresponde a una sola mascota.
 
-Relación ``atiende`` (``Veterinario`` 1:N ``Consulta``): la clave ajena ``id_veterinario`` (o ``num_colegiado``) va en la tabla ``Consulta``, porque cada consulta la atiende un único veterinario.
+Relación ``atiende`` (``Veterinario`` 1:N ``Consulta``): la clave ajena ``num_colegiado`` va en la tabla ``Consulta``, porque cada consulta la atiende un único veterinario.
 
 Decisiones tomadas que el enunciado no especificaba:
 
@@ -89,7 +95,15 @@ Son reglas de negocio o del mundo real que exceden las capacidades de las restri
 
 **(teoría 4, apartado 9): una tabla por cada tabla, con columna, tipo, si admite nulos, si es clave y qué significa.**
 
-
+### Cliente (tabla)
+| Columna | Tipo | Nulo | Clave | Significado | Dominio | Ejemplo |
+|---|---|---|---|---|---|---|
+| `id_jugador` | `INT` | No | PK | Identificador del jugador en la liga | Entero positivo | `32` |
+| `nombre` | `VARCHAR(80)` | No | | Nombre y apellidos | | `Víctor Gil` |
+| `posicion` | `VARCHAR(10)` | No | | Posición en el campo | `portero`, `cierre`, `ala`, `pívot` | `pívot` |
+| `dorsal` | `TINYINT UNSIGNED` | No | UK con `id_equipo` | Número de la camiseta. No se repite dentro de un equipo | 1 a 99 | `3` |
+| `fecha_nacimiento` | `DATE` | No | | | Año-mes-día | `1995-12-14` |
+| `id_equipo` | `INT` | No | FK → `equipo` | Equipo en el que juega | Un `id_equipo` que exista | `4` |
 
 ## 5. Dónde ha guardado MariaDB las tablas
 
