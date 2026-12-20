@@ -140,9 +140,136 @@ Son reglas de negocio o del mundo real que exceden las capacidades de las restri
 ## 5. Dónde ha guardado MariaDB las tablas
 
 **La salida de SHOW TABLE STATUS; y qué motor usan.**
+|Name|Engine|Version|Row_format|Rows|Avg_row_length|Data_length|Max_data_length|Index_length|Data_free|Auto_increment|Create_time|Update_time|Check_time|Collation|Checksum|Create_options|Comment|Max_index_length|Temporary|
+|----|------|-------|----------|----|--------------|-----------|---------------|------------|---------|--------------|-----------|-----------|----------|---------|--------|--------------|-------|----------------|---------|
+|cliente|InnoDB|10|Dynamic|8|2048|16384|0|0|0||2026-12-20 13:49:37.000|2026-12-20 13:53:08.000||utf8mb4_spanish_ci||||0|N|
+|consulta|InnoDB|11|Dynamic|20|819|16384|0|32768|0|21|2026-12-20 13:49:37.000|2026-12-20 13:53:08.000||utf8mb4_spanish_ci||||0|N|
+|mascota|InnoDB|11|Dynamic|12|1365|16384|0|16384|0|13|2026-12-20 13:49:37.000|2026-12-20 13:53:08.000||utf8mb4_spanish_ci||||0|N|
+|veterinario|InnoDB|10|Dynamic|3|5461|16384|0|0|0||2026-12-20 13:49:37.000|2026-12-20 13:53:08.000||utf8mb4_spanish_ci||||0|N|
 
 ## 6. Las consultas
 
 **Cada pregunta, la consulta, el resultado (copiado o captura) y una frase que explique cómo funciona.**
+### 1. JOIN de dos tablas con un filtro
+
+```sql
+select c.nombre as cliente, m.nombre as mascota, m.especie
+from cliente c
+join mascota m on c.dni = m.dni_cliente
+where m.especie = 'gato';
+```
+
+**Cómo funciona:** Une cada cliente con sus mascotas por el DNI y filtra con `where` para mostrar únicamente las filas donde la especie es `'gato'`.
+
+---
+
+### 2. JOIN de tres o más tablas, pasando por la tabla intermedia
+
+```sql
+select m.nombre as mascota, c.nombre as cliente, co.fecha, co.motivo, v.nombre as veterinario
+from consulta co
+join mascota m on co.id_mascota = m.id_mascota
+join cliente c on m.dni_cliente = c.dni
+join veterinario v on co.num_colegiado = v.num_colegiado;
+```
+
+**Cómo funciona:** Enlaza la tabla `consulta` con `mascota`, `cliente` y `veterinario` mediante sus claves ajenas para mostrar toda la información completa de cada visita en una sola fila.
+
+---
+
+### 3. JOIN con GROUP BY y COUNT
+
+```sql
+select v.nombre as veterinario, count(co.id_consulta) as num_consultas
+from veterinario v
+join consulta co on v.num_colegiado = co.num_colegiado
+group by v.num_colegiado, v.nombre;
+```
+
+**Cómo funciona:** Une los veterinarios con sus consultas, los agrupa por número de colegiado y nombre, y cuenta cuántas consultas ha atendido cada uno con `count`.
+
+---
+
+### 4. JOIN con GROUP BY, SUM y HAVING
+
+```sql
+select c.nombre as cliente, sum(co.importe) as total_gastado
+from cliente c
+join mascota m on c.dni = m.dni_cliente
+join consulta co on m.id_mascota = co.id_mascota
+group by c.dni, c.nombre
+having sum(co.importe) > 100;
+```
+
+**Cómo funciona:** Suma el importe de todas las consultas de las mascotas de cada cliente y usa `having` para filtrar y mostrar solo a los que han gastado más de 100 €.
+
+---
+
+### 5. LEFT JOIN: que salgan todos, también los que tienen 0
+
+```sql
+select m.nombre as mascota, count(co.id_consulta) as num_consultas
+from mascota m
+left join consulta co on m.id_mascota = co.id_mascota
+group by m.id_mascota, m.nombre;
+```
+
+**Cómo funciona:** Usa `left join` para conservar todas las mascotas aunque no tengan consultas registradas, y al contar `co.id_consulta` (en lugar de `*`) las que nunca han ido aparecen con un `0`.
+
+---
+
+### 6. LEFT JOIN ... IS NULL: los que no tienen ninguno
+
+```sql
+select m.nombre as mascota, m.especie
+from mascota m
+left join consulta co on m.id_mascota = co.id_mascota
+where co.id_consulta is null;
+```
+
+**Cómo funciona:** Mantiene todas las mascotas con `left join` y filtra con `where co.id_consulta is null` para quedarse únicamente con las que no tienen ninguna consulta asociada.
+
+---
+
+### 7. JOIN que repite filas y DISTINCT para que cada uno salga una vez
+
+```sql
+select distinct c.nombre as cliente
+from cliente c
+join mascota m on c.dni = m.dni_cliente
+where m.especie = 'gato';
+```
+
+**Cómo funciona:** Busca los clientes que tienen gatos y aplica `distinct` para eliminar nombres repetidos en caso de que un mismo cliente tenga más de un gato.
+
+---
+
+### 8. "El que más": ORDER BY ... DESC y LIMIT 1
+
+```sql
+select c.nombre as cliente, sum(co.importe) as total_gastado
+from cliente c
+join mascota m on c.dni = m.dni_cliente
+join consulta co on m.id_mascota = co.id_mascota
+group by c.dni, c.nombre
+order by total_gastado desc
+limit 1;
+```
+
+**Cómo funciona:** Calcula el gasto total de cada cliente, ordena los resultados de mayor a menor con `order by ... desc` y toma únicamente la primera fila con `limit 1` (si hay empate, solo muestra uno).
+
+---
+
+### 9. La pregunta 6 otra vez, con GROUP BY ... HAVING COUNT(...) = 0
+
+```sql
+select m.nombre as mascota, m.especie
+from mascota m
+left join consulta co on m.id_mascota = co.id_mascota
+group by m.id_mascota, m.nombre, m.especie
+having count(co.id_consulta) = 0;
+```
+
+**Cómo funciona:** Agrupa todas las mascotas tras el `left join` y filtra los grupos con `having count(co.id_consulta) = 0` para devolver las mismas mascotas sin consultas que la pregunta 6, aunque la opción del `is null` es más directa y eficiente.
 
 ## 7. Quién ha hecho qué.
