@@ -96,14 +96,46 @@ Son reglas de negocio o del mundo real que exceden las capacidades de las restri
 **(teoría 4, apartado 9): una tabla por cada tabla, con columna, tipo, si admite nulos, si es clave y qué significa.**
 
 ### Cliente (tabla)
+
 | Columna | Tipo | Nulo | Clave | Significado | Dominio | Ejemplo |
-|---|---|---|---|---|---|---|
-| `id_jugador` | `INT` | No | PK | Identificador del jugador en la liga | Entero positivo | `32` |
-| `nombre` | `VARCHAR(80)` | No | | Nombre y apellidos | | `Víctor Gil` |
-| `posicion` | `VARCHAR(10)` | No | | Posición en el campo | `portero`, `cierre`, `ala`, `pívot` | `pívot` |
-| `dorsal` | `TINYINT UNSIGNED` | No | UK con `id_equipo` | Número de la camiseta. No se repite dentro de un equipo | 1 a 99 | `3` |
-| `fecha_nacimiento` | `DATE` | No | | | Año-mes-día | `1995-12-14` |
-| `id_equipo` | `INT` | No | FK → `equipo` | Equipo en el que juega | Un `id_equipo` que exista | `4` |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `dni` | `VARCHAR(9)` | No | PK | Documento nacional de identidad del cliente (no se repite) | 8 dígitos y 1 letra (formato DNI/NIE) | `12345678A` |
+| `nombre` | `VARCHAR(80)` | No | | Nombre y apellidos del cliente | | `Ana López` |
+| `telefono` | `VARCHAR(15)` | No | | Teléfono de contacto | 9 dígitos (puede incluir prefijo) | `612345678` |
+
+---
+
+### Mascota (tabla)
+
+| Columna | Tipo | Nulo | Clave | Significado | Dominio | Ejemplo |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `id_mascota` | `INT` | No | PK | Identificador único de la mascota | Entero positivo | `1` |
+| `nombre` | `VARCHAR(50)` | No | | Nombre de la mascota | | `Toby` |
+| `especie` | `VARCHAR(10)` | No | | Especie animal | `perro`, `gato`, `conejo`, `ave`, `otro` | `perro` |
+| `fecha_nacimiento` | `DATE` | Sí | | Fecha de nacimiento (puede desconocerse) | Año-mes-día | `2021-05-10` |
+| `dni_cliente` | `VARCHAR(9)` | No | FK → `cliente` | Dueño de la mascota | Un `dni` que exista en `cliente` | `12345678A` |
+
+---
+
+### Veterinario (tabla)
+
+| Columna | Tipo | Nulo | Clave | Significado | Dominio | Ejemplo |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `num_colegiado` | `VARCHAR(20)` | No | PK | Número de colegiado del veterinario (no se repite) | Código único alfanumérico | `Z-1042` |
+| `nombre` | `VARCHAR(80)` | No | | Nombre y apellidos del veterinario | | `Carlos Ruiz` |
+
+---
+
+### Consulta (tabla)
+
+| Columna | Tipo | Nulo | Clave | Significado | Dominio | Ejemplo |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `id_consulta` | `INT` | No | PK | Identificador único de la consulta | Entero positivo | `101` |
+| `fecha` | `DATE` | No | | Fecha en la que se realiza la consulta | Año-mes-día | `2026-12-20` |
+| `motivo` | `VARCHAR(200)` | No | | Razón o descripción de la visita | Texto descriptivo | `Vacuna anual` |
+| `importe` | `DECIMAL(8,2)` | No | | Coste de la consulta en euros | Mayor o igual que 0 (`>= 0`) | `45.50` |
+| `id_mascota` | `INT` | No | FK → `mascota` | Mascota atendida | Un `id_mascota` que exista en `mascota` | `1` |
+| `num_colegiado` | `VARCHAR(20)` | No | FK → `veterinario` | Veterinario que atiende la consulta | Un `num_colegiado` que exista en `veterinario` | `Z-1042` |
 
 ## 5. Dónde ha guardado MariaDB las tablas
 
