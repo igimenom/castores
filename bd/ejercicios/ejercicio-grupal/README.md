@@ -159,6 +159,8 @@ join mascota m on c.dni = m.dni_cliente
 where m.especie = 'gato';
 ```
 
+![Resultado consulta 1](capturas/consulta1.PNG)
+
 **Cómo funciona:** Une cada cliente con sus mascotas por el DNI y filtra con `where` para mostrar únicamente las filas donde la especie es `'gato'`.
 
 ---
@@ -173,6 +175,8 @@ join cliente c on m.dni_cliente = c.dni
 join veterinario v on co.num_colegiado = v.num_colegiado;
 ```
 
+![Resultado consulta 2](capturas/consulta2.PNG)
+
 **Cómo funciona:** Enlaza la tabla `consulta` con `mascota`, `cliente` y `veterinario` mediante sus claves ajenas para mostrar toda la información completa de cada visita en una sola fila.
 
 ---
@@ -185,6 +189,8 @@ from veterinario v
 join consulta co on v.num_colegiado = co.num_colegiado
 group by v.num_colegiado, v.nombre;
 ```
+
+![Resultado consulta 3](capturas/consulta3.PNG)
 
 **Cómo funciona:** Une los veterinarios con sus consultas, los agrupa por número de colegiado y nombre, y cuenta cuántas consultas ha atendido cada uno con `count`.
 
@@ -201,6 +207,8 @@ group by c.dni, c.nombre
 having sum(co.importe) > 100;
 ```
 
+![Resultado consulta 4](capturas/consulta4.PNG)
+
 **Cómo funciona:** Suma el importe de todas las consultas de las mascotas de cada cliente y usa `having` para filtrar y mostrar solo a los que han gastado más de 100 €.
 
 ---
@@ -213,6 +221,8 @@ from mascota m
 left join consulta co on m.id_mascota = co.id_mascota
 group by m.id_mascota, m.nombre;
 ```
+
+![Resultado consulta 5](capturas/consulta5.PNG)
 
 **Cómo funciona:** Usa `left join` para conservar todas las mascotas aunque no tengan consultas registradas, y al contar `co.id_consulta` (en lugar de `*`) las que nunca han ido aparecen con un `0`.
 
@@ -227,6 +237,8 @@ left join consulta co on m.id_mascota = co.id_mascota
 where co.id_consulta is null;
 ```
 
+![Resultado consulta 6](capturas/consulta6.PNG)
+
 **Cómo funciona:** Mantiene todas las mascotas con `left join` y filtra con `where co.id_consulta is null` para quedarse únicamente con las que no tienen ninguna consulta asociada.
 
 ---
@@ -239,6 +251,8 @@ from cliente c
 join mascota m on c.dni = m.dni_cliente
 where m.especie = 'gato';
 ```
+
+![Resultado consulta 7](capturas/consulta7.PNG)
 
 **Cómo funciona:** Busca los clientes que tienen gatos y aplica `distinct` para eliminar nombres repetidos en caso de que un mismo cliente tenga más de un gato.
 
@@ -256,6 +270,8 @@ order by total_gastado desc
 limit 1;
 ```
 
+![Resultado consulta 8](capturas/consulta8.PNG)
+
 **Cómo funciona:** Calcula el gasto total de cada cliente, ordena los resultados de mayor a menor con `order by ... desc` y toma únicamente la primera fila con `limit 1` (si hay empate, solo muestra uno).
 
 ---
@@ -270,6 +286,7 @@ group by m.id_mascota, m.nombre, m.especie
 having count(co.id_consulta) = 0;
 ```
 
-**Cómo funciona:** Agrupa todas las mascotas tras el `left join` y filtra los grupos con `having count(co.id_consulta) = 0` para devolver las mismas mascotas sin consultas que la pregunta 6, aunque la opción del `is null` es más directa y eficiente.
+![Resultado consulta 9](capturas/consulta9.PNG)
 
+**Cómo funciona:** Agrupa todas las mascotas tras el `left join` y filtra los grupos con `having count(co.id_consulta) = 0` para devolver las mismas mascotas sin consultas que la pregunta 6, aunque la opción del `is null` es más directa y eficiente.
 ## 7. Quién ha hecho qué.
