@@ -290,3 +290,9 @@ having count(co.id_consulta) = 0;
 
 **Cómo funciona:** Agrupa todas las mascotas tras el `left join` y filtra los grupos con `having count(co.id_consulta) = 0` para devolver las mismas mascotas sin consultas que la pregunta 6, aunque la opción del `is null` es más directa y eficiente.
 ## 7. Quién ha hecho qué.
+
+**Iván**: 2, 3, 4
+**Marcos**: 5, 6.1, 6.2, 6.3
+**Javier**: 6.4, 6.5, 6.6
+**Bruno**: 6.7, 6.8, 6.9
+**Moha**: 1
